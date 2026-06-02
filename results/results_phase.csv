@@ -1,0 +1,8 @@
+phase,phase_num,success_rate,n_evaluable,suppressed
+EARLY_PHASE1,0.5,,1,True
+PHASE1,1.0,0.0,43,False
+PHASE1/PHASE2,1.5,0.0,26,False
+PHASE2,2.0,70.1,231,False
+PHASE2/PHASE3,2.5,,9,True
+PHASE3,3.0,80.3,71,False
+PHASE4,4.0,87.5,16,False

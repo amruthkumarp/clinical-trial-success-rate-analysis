@@ -1,0 +1,11 @@
+primary_indication,success_rate,n_evaluable,suppressed
+Colorectal Cancer,90.0,10,False
+Prostate Cancer,57.1,14,False
+Breast Cancer,56.7,30,False
+Pancreatic Cancer,54.5,11,False
+Acute Myeloid Leukemia,46.2,13,False
+Non-Small Cell Lung Cancer,45.5,22,False
+Multiple Myeloma,29.4,17,False
+Epithelial Neoplasm,,9,True
+Gastric Cancer,,7,True
+Solid Tumors,,6,True

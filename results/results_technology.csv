@@ -1,0 +1,32 @@
+primary_technology,success_rate,n_evaluable,suppressed
+Other Protein Therapy,88.9,18,False
+Small Molecule,62.2,251,False
+Antibody,60.4,53,False
+Antibody Drug Conjugate (ADC),,4,True
+Antibody Radiopharmaceutical,,1,True
+Antisense Oligonucleotide (ASO),,1,True
+Cancer Vaccine,,1,True
+Cell Therapy,,1,True
+Chimeric Antigen Receptor Gamma Delta (Î³Î´) T-Cell Therapy (CAR-Î³Î´T),,1,True
+Chimeric Antigen Receptor T-Cell Therapy (CAR-T),,1,True
+Cytokine Fusion Protein (Immunocytokine),,0,True
+DNA Oligonucleotide Therapy,,0,True
+Engineered Protein Therapy,,8,True
+Gene Therapy,,1,True
+Herbal/Traditional Chinese Medicine,,1,True
+Imaging,,3,True
+Live biotherapeutics,,2,True
+Mesenchymal Stem Cell Therapy (MSCs),,1,True
+Oncolytic Bacteria,,2,True
+Oncolytic Virus,,1,True
+Radiopharmaceutical,,0,True
+Radiopharmaceutical Imaging,,3,True
+Radiopharmaceuticals,,0,True
+Small Interfering RNA (siRNA),,1,True
+Small Molecule Radiopharmaceutical,,0,True
+Subunit Vaccine,,0,True
+T-Cell Replacement Therapy,,1,True
+Toxin Fusion Protein (Immunotoxin),,1,True
+Tumor Inflitrating Lymphocyte Therapy (TIL),,0,True
+Vaccine Adjuvant,,1,True
+mRNA,,1,True

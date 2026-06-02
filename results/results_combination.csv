@@ -1,0 +1,3 @@
+is_combination,success_rate,n_evaluable,suppressed,therapy_type
+False,59.3,135,False,Single Agent
+True,59.7,268,False,Combination

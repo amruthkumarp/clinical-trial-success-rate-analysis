@@ -1,0 +1,2717 @@
+nct_id,drug_name,drug_code,technology
+NCT06669572,Pembrolizumab,B936,Antibody
+NCT06669572,Lenvatinib,B261,Small Molecule
+NCT06883552,Tislelizumab,B1344,Antibody
+NCT06366490,Innocell,B11796,Cancer Vaccine
+NCT06835387,Irinotecan Sucrosofate,B1128,Small Molecule
+NCT06835387,Dexamethasone,B1229,
+NCT06835387,5-HT3 Receptor Antagonist,B493,
+NCT06835387,Oxaliplatin,B226,
+NCT06835387,Fluorouracil,,
+NCT06835387,Folinic acid,,
+NCT06896188,Retifanlimab,B1394,Antibody
+NCT06896188,Oxaliplatin,B1229,Small Molecule
+NCT06896188,Folinic acid,B226,
+NCT06896188,Irinotecan,B1679,
+NCT06896188,Fluorouracil,B493,
+NCT06896188,Elraglusib,B1684,
+NCT06822972,Selinexor,B1030,Small Molecule
+NCT06906562,Pemigatinib,B1274,Small Molecule
+NCT06906562,Computed Tomography Colonography,,
+NCT06906562,Magnetic Resonance Imaging,,
+NCT06328036,Atezolizumab,B1084,Antibody
+NCT06328036,Biospecimen Collection,B1397,
+NCT06328036,Magnetic Resonance Imaging,,
+NCT06328036,Surgical Procedure,,
+NCT06328036,Tiragolumab,,
+NCT06066138,Atezolizumab,B1084,Antibody
+NCT06908031,Radiation Therapy,B4868,Antibody
+NCT06908031,Iparomlimab,B164,
+NCT06908031,mFOLFOX6,B167,
+NCT06908031,Cetuximab,,
+NCT06908031,Bevacizumab,,
+NCT06908031,Resection,,
+NCT06912152,Fludarabine,B346,Small Molecule
+NCT06912152,Cyclophosphamide,B2818,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT06912152,MT-027,B9987,
+NCT05903833,Pembrolizumab,B936,Antibody
+NCT05903833,Lenvatinib,B261,Small Molecule
+NCT06364267,Tamoxifen,B2062,Small Molecule
+NCT06364267,Exemestane,B86,
+NCT06508931,Zamtocabtagene autoleucel,B3067,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT06517017,Isatuximab,B1027,Antibody
+NCT06517017,Dexamethasone,B1128,Small Molecule
+NCT06517017,Lenalidomide,B2071,
+NCT06887803,Roginolisib,B1079,Small Molecule
+NCT06887803,Ruxolitinib,B481,
+NCT06882746,BI 765049,B6032,Antibody
+NCT06682637,Melphalan flufenamide,B1434,Engineered Protein Therapy
+NCT06682637,Dexamethasone,B1128,Small Molecule
+NCT06914128,PH020,B11897,Small Molecule
+NCT06728072,Metronidazole,B282,Small Molecule
+NCT06728072,Ciprofloxacin,B2048,
+NCT06728072,Aspirin,B856,
+NCT06834672,IBI 354,B4829,Antibody Drug Conjugate (ADC)
+NCT06834672,Paclitaxel,B1250,Small Molecule
+NCT06834672,Gemcitabine,B2079,
+NCT06834672,Pegylated liposomal doxorubicin,B2819,
+NCT06856200,Sirolimus,B1227,Small Molecule
+NCT06856200,Palbociclib,B504,
+NCT06856200,Fulvestrant,B276,
+NCT06560879,Lactobacillus rhamnosus,,
+NCT06560879,Bifidobacterium bifidum,,
+NCT06560879,Placebo Control,,
+NCT06801730,irinotecan liposomal,B9057,Antibody
+NCT06801730,Bevacizumab,B167,
+NCT06851247,Toripalimab,B1346,Antibody
+NCT06851247,Catequentinib,B1436,Small Molecule
+NCT06851247,Gemcitabine,B2079,
+NCT06851247,Cisplatin,B49,
+NCT06851247,Intensity-Modulated Radiation Therapy,,
+NCT06352866,Siltuximab,B454,Antibody
+NCT06352866,Teclistamab,B1522,
+NCT06744894,Selinexor,B1030,Small Molecule
+NCT06744894,Ixazomib,B783,
+NCT06744894,Lenalidomide,B2071,
+NCT06772428,Megestrol acetate,B9385,
+NCT06772428,Radiation Therapy,,
+NCT06772428,Chemotherapy,,
+NCT06720324,Fludarabine,B346,Small Molecule
+NCT06720324,Cyclophosphamide,B2818,
+NCT06720324,Anti-CD7 CAR T-cells,,
+NCT06735131,Toripalimab,B1346,Antibody
+NCT06735131,Radiation Therapy,B7744,Small Molecule
+NCT06735131,Chemotherapy,B2079,
+NCT06735131,Nab-paclitaxel,B274,
+NCT06735131,Gemcitabine,,
+NCT06735131,Carboplatin,,
+NCT06730932,Tifcemalimab,B1784,Antibody
+NCT06730932,Toripalimab,B1346,
+NCT06667908,Hafnium oxide,B1398,Small Molecule Radiopharmaceutical
+NCT06667908,Durvalumab,B977,Antibody
+NCT06667908,Intensity-Modulated Radiation Therapy,B274,Small Molecule
+NCT06667908,Carboplatin,B1250,
+NCT06667908,Paclitaxel,,
+NCT06700395,TQB2029,B11968,Antibody
+NCT06749886,Denosumab,B235,Antibody
+NCT06749886,Tislelizumab,B1344,Small Molecule
+NCT06749886,Docetaxel,B2814,
+NCT06171685,Teclistamab,B1522,Antibody
+NCT06171685,Investigational New Drug,,
+NCT06682611,SYHA-1813,B11091,Small Molecule
+NCT06682611,SG 001,B2752,Antibody
+NCT06682611,HB 1801,B11566,
+NCT06682611,Carboplatin,B274,
+NCT06682611,Cisplatin,B49,
+NCT06682611,Paclitaxel,B1250,
+NCT06682611,Etoposide,B1463,
+NCT06682611,Everolimus,B511,
+NCT06682611,Regorafenib,B526,
+NCT06647563,Toripalimab,B1346,Antibody
+NCT06647563,Cetuximab,B164,Small Molecule
+NCT06647563,Nab-paclitaxel,B7744,
+NCT06647563,Carboplatin,B274,
+NCT06647563,Cisplatin,B49,
+NCT06647563,Radiation Therapy,,
+NCT06673693,Tislelizumab,B1344,Antibody
+NCT06673693,Stereotactic Body Radiation Therapy,,
+NCT06217536,Lurbinectedin,B1273,Small Molecule
+NCT06217536,Radiation Therapy,,
+NCT06217536,Surgery,,
+NCT06613152,HS-IT201,B11232,Tumor Inflitrating Lymphocyte Therapy (TIL)
+NCT06490536,Oxaliplatin,B1229,Small Molecule
+NCT06490536,Capecitabine,B474,Antibody
+NCT06490536,Folinic acid,B226,
+NCT06490536,Fluorouracil,B493,
+NCT06490536,Temozolomide,B2056,
+NCT06490536,Irinotecan,B1679,
+NCT06490536,Nivolumab,B714,
+NCT06490536,Ipilimumab,B480,
+NCT06490536,Trastuzumab,B168,
+NCT06490536,Pertuzumab,B538,
+NCT06490536,Panitumumab,B194,
+NCT06253637,Daratumumab,B415,Antibody
+NCT06578286,JNJ-0683,B2500,Antibody Drug Conjugate (ADC)
+NCT06519370,FDA018-ADC,B5157,Antibody Drug Conjugate (ADC)
+NCT06519370,Eribulin,B387,Small Molecule
+NCT06519370,Capecitabine,B474,
+NCT06519370,Gemcitabine,B2079,
+NCT06519370,Vinorelbine,B1929,
+NCT06261814,Sulfur Hexafluoride Lipid Microspheres,,
+NCT06261814,Contrast-Enhanced Ultrasound,,
+NCT06261814,Transarterial Chemoembolization,,
+NCT06416410,Glecirasib,B1847,Small Molecule
+NCT06416410,Tislelizumab,B1344,Antibody
+NCT06416410,JAB 3312,B2830,
+NCT06416410,Pemetrexed,B814,
+NCT06416410,Carboplatin,B274,
+NCT06549595,AZD0486,B2625,Antibody
+NCT06549595,Rituximab,B163,Small Molecule
+NCT06549595,Cyclophosphamide,B2818,
+NCT06549595,Doxorubicin,B1914,
+NCT06549595,Vincristine,B2083,
+NCT06549595,Prednisone,B1979,
+NCT06549595,Bendamustine,B1689,
+NCT06509568,Nab-paclitaxel,B274,Small Molecule
+NCT06509568,Carboplatin,B1346,Antibody
+NCT06509568,Toripalimab,,
+NCT06509568,Esophagectomy,,
+NCT06509568,Intensity-Modulated Radiation Therapy,,
+NCT06509568,Volume Modulated Arc Therapy,,
+NCT06509568,Immunotherapy,,
+NCT06080165,Sirolimus,B1227,Small Molecule
+NCT06080165,Placebo Control,,
+NCT06525948,Recombinant Human Thrombopoietin,B2845,Small Molecule
+NCT06525948,Cyclosporin,,
+NCT06444412,Computed Tomography,B3880,Radiopharmaceutical Imaging
+NCT06444412,Gallium Ga-68 gozetotide,,
+NCT06444412,Positron Emission Tomography,,
+NCT06562920,Adebrelimab,B2489,Antibody
+NCT06562920,Chemotherapy,,
+NCT06562920,Stereotactic Body Radiation Therapy,,
+NCT06562920,Surgical Procedure,,
+NCT06260033,Biospecimen Collection,B3726,Radiopharmaceutical Imaging
+NCT06260033,Bone Scan,,
+NCT06260033,Computed Tomography,,
+NCT06260033,18F-fluoroestradiol,,
+NCT06260033,Positron Emission Tomography,,
+NCT06260033,Questionnaire Administration,,
+NCT06260033,Stereotactic Body Radiation Therapy,,
+NCT05901194,Lenvatinib,B261,Small Molecule
+NCT06734182,Envafolimab,B1384,Antibody
+NCT06734182,Disitamab vedotin,B1763,Antibody Drug Conjugate (ADC)
+NCT06734182,Carboplatin,B274,Small Molecule
+NCT06422156,Stereotactic Body Radiation Therapy,B662,Antibody
+NCT06422156,Nimotuzumab,B2079,Small Molecule
+NCT06422156,Gemcitabine,B2855,
+NCT06422156,Gimeracil/oteracil/tegafur,B474,
+NCT06422156,Capecitabine,,
+NCT06881537,Capecitabine,B474,Small Molecule
+NCT06881537,Oxaliplatin,B1229,Antibody
+NCT06881537,Bevacizumab,B167,
+NCT06881537,Tislelizumab,B1344,
+NCT06332430,Immunogenic Cell Death Inducer CAN2109,,
+NCT06402383,Human papillomavirus vaccine,B3475,
+NCT06408194,Anti-CD22 CAR T Cells Preparation,B971,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT06408194,Tisagenlecleucel,,
+NCT06408194,Lymphodepletion Therapy,,
+NCT06428682,Tranexamic Acid,,
+NCT06428682,Placebo Control,,
+NCT06300320,Rovadicitinib,B1844,Small Molecule
+NCT06255379,Fruquintinib,B1437,Small Molecule
+NCT06255379,Gimeracil/oteracil/tegafur,B2855,
+NCT06358638,Daratumumab,B415,Antibody
+NCT06358638,Alemtuzumab,B169,Small Molecule
+NCT06358638,Sirolimus,B1227,
+NCT06358638,Total-Body Irradiation,,
+NCT06494514,Eculizumab,B195,Antibody
+NCT06494514,Oxaliplatin,B1229,Small Molecule
+NCT06494514,Fluorouracil,B493,
+NCT06494514,FU-LV Regimen,B2079,
+NCT06494514,PDCD1 wt Allele,,
+NCT06494514,Stereotactic Body Radiation Therapy,,
+NCT06494514,Gemcitabine,,
+NCT06494514,Nab-paclitaxel,,
+NCT06271551,Transdermal Estrogen,,
+NCT06271551,Resistance Training,,
+NCT06297226,Arlocabtagene autoleucel,B4660,Cell Therapy
+NCT06432296,M 701,B3160,Antibody
+NCT06432296,Paracentesis,,
+NCT06099366,Vincristine,B2083,Small Molecule
+NCT06099366,Asparaginase,B725,Other Protein Therapy
+NCT06099366,Dexamethasone,B1128,
+NCT06099366,Cytarabine Intrathecal Regimen,B2978,
+NCT06099366,Intrathecal Methotrexate/Methotrexate/Pegaspargase/Vincristine Regimen,B2818,
+NCT06099366,Mercaptopurine,B2050,
+NCT06099366,Methotrexate Intrathecal Regimen,B997,
+NCT06099366,Cyclophosphamide,B1914,
+NCT06099366,Cytarabine,,
+NCT06099366,Methotrexate,,
+NCT06099366,Doxorubicin,,
+NCT05679921,Pembrolizumab,B936,Antibody
+NCT05679921,Pazopanib,B1649,Small Molecule
+NCT05735028,Centipeda minima Decoction,,
+NCT05735028,PD-1/PD-L1 inhibitor,,
+NCT06329999,Mitoxantrone liposomal,B2930,Small Molecule
+NCT06329999,Cytarabine,B2050,Other Protein Therapy
+NCT06329999,Filgrastim,B157,
+NCT06329999,Vincristine,B2083,
+NCT06329999,Hematopoietic Cell Transplantation,,
+NCT06208462,Adebrelimab,B2489,Antibody
+NCT06208462,Lenvatinib,B261,Small Molecule
+NCT06208462,Gemcitabine,B2079,
+NCT06208462,Oxaliplatin,B1229,
+NCT05967182,Pembrolizumab,B936,Antibody
+NCT05967182,Gemcitabine,B2079,Small Molecule
+NCT05967182,Cisplatin,B49,
+NCT06440811,SOX,,
+NCT06440811,PD-1 Inhibitor,,
+NCT06440811,FLOT,,
+NCT05567770,Actinium Ac 225 Rosopatamab Tetraxetan,,
+NCT05567770,Stereotactic Body Radiation Therapy,,
+NCT06077760,V 940,B5475,Cancer Vaccine
+NCT06077760,Pembrolizumab,B936,Antibody
+NCT06077760,Placebo Control,,
+NCT06132438,PEP-CMV Vaccine,,
+NCT05995041,CLL-1/CD33/CD38/CD123-specific universal CAR- T cells (Shenzhen Geno-Immune Medical Institute),B11726,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT06017323,Gemcitabine,B2079,Small Molecule
+NCT06017323,Nab-paclitaxel,B7744,
+NCT06017323,Proglumide,B945,
+NCT06109207,Camrelizumab,B1309,Antibody
+NCT06109207,Dalpiciclib,B1659,Small Molecule
+NCT06081595,Fuzuloparib,B2371,Small Molecule
+NCT06081595,Rivoceranib,B948,
+NCT06109064,Venetoclax,B927,Small Molecule
+NCT06109064,Decitabine,B113,
+NCT06109064,Azacitidine,B322,
+NCT06008119,Tunlametinib,B1757,Small Molecule
+NCT06008119,Vemurafenib,B216,Antibody
+NCT06008119,Bevacizumab,B167,
+NCT06008119,Cetuximab,B164,
+NCT06321887,Ferrous fumarate,B97,Small Molecule
+NCT05863195,Bevacizumab,B167,Antibody
+NCT05863195,Cetuximab,B164,Small Molecule
+NCT05863195,Computed Tomography,B2088,
+NCT05863195,Floxuridine,B493,
+NCT05863195,Fluorouracil,B488,
+NCT05863195,Ganciclovir,B1679,
+NCT05863195,Intrahepatic Infusion Procedure,B226,
+NCT05863195,Irinotecan,B1229,
+NCT05863195,Folinic acid,B194,
+NCT05863195,Oxaliplatin,,
+NCT05863195,Panitumumab,,
+NCT05863195,Single Photon Emission Computed Tomography,,
+NCT05318469,Ivermectin,B96,Small Molecule
+NCT05318469,Balstilimab,B1355,Antibody
+NCT06080893,Ferric carboxymaltose,B685,Small Molecule
+NCT05888844,INCB 099280,B5063,Small Molecule
+NCT06092957,Cisplatin,B49,Small Molecule
+NCT06092957,Camrelizumab,B1309,Antibody
+NCT06092957,Toripalimab,B1346,
+NCT06092957,Adebrelimab,B2489,
+NCT06092957,Intensity-Modulated Radiation Therapy,,
+NCT06045689,Luspatercept,B911,Engineered Protein Therapy
+NCT05786573,Obexelimab,,
+NCT06057168,Gadopiclenol,B1298,Radiopharmaceutical
+NCT06057168,Gadoterate-meglumine,B3447,Small Molecule
+NCT06015568,MCLA-129,B5742,Antibody
+NCT06015568,Befotertinib,B1736,Small Molecule
+NCT06020833,Roxadustat,B825,Small Molecule
+NCT06020833,Tretinoin,B1110,
+NCT06809426,[177Lu]-LNC1011,B10548,Radiopharmaceuticals
+NCT03529448,Dronabinol,B1565,Small Molecule
+NCT03529448,Temozolomide,B2056,
+NCT03529448,Radiation Therapy,,
+NCT05907304,Naporafenib,B2556,Small Molecule
+NCT05907304,Trametinib,B575,
+NCT05918250,MRNA 2736,B6406,mRNA
+NCT05453396,Loncastuximab tesirine,B1323,Antibody Drug Conjugate (ADC)
+NCT05553041,18F-Fluciclovine,B2849,Radiopharmaceutical Imaging
+NCT05553041,Positron Emission Tomography and Magnetic Resonance Imaging,,
+NCT05553041,Magnetic Resonance Imaging,,
+NCT06041425,Oxycodone,B1993,Small Molecule
+NCT06041425,Transarterial Chemoembolization,B1995,
+NCT06041425,Sufentanil,,
+NCT05770531,Biospecimen Collection,B1036,Antibody Drug Conjugate (ADC)
+NCT05770531,Computed Tomography,,
+NCT05770531,Magnetic Resonance Imaging,,
+NCT05770531,Sacituzumab govitecan,,
+NCT06007846,memantine hydrochloride,B9273,
+NCT05954312,VVD-130037,B5009,Small Molecule
+NCT05777278,Savolitinib,B988,Small Molecule
+NCT05777278,Docetaxel,B2814,
+NCT05850234,GC 012F,B4400,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT05687110,Biopsy,B8884,
+NCT05687110,Biospecimen Collection,,
+NCT05687110,Diagnostic Imaging,,
+NCT05687110,novobiocin sodium,,
+NCT05961696,Mosunetuzumab,B1328,Antibody
+NCT05751265,Tislelizumab,B1344,Antibody
+NCT05751265,Fluorouracil,B493,Small Molecule
+NCT05751265,Paclitaxel,B1250,
+NCT05443425,Colestyramine,B3231,Small Molecule
+NCT05443425,Leflunomide,B2103,
+NCT05443425,Steroid Therapy,,
+NCT05812807,Pembrolizumab,B936,Antibody
+NCT05812807,Patient Observation,,
+NCT05812807,Biopsy,,
+NCT05812807,Biospecimen Collection,,
+NCT05812807,Questionnaire Administration,,
+NCT05926960,Encorafenib,B981,Small Molecule
+NCT05926960,Binimetinib,B949,Antibody
+NCT05926960,Pembrolizumab,B936,
+NCT05926960,Ipilimumab,B480,
+NCT05926960,Nivolumab,B714,
+NCT05443464,OSSM 001,B11522,Mesenchymal Stem Cell Therapy (MSCs)
+NCT05894837,Serplulimab,B1535,Antibody
+NCT05894837,Regorafenib,B526,Small Molecule
+NCT05894837,Intrahepatic Infusion Procedure,,
+NCT05400902,Oxaliplatin,B1229,Small Molecule
+NCT05400902,Folinic acid,B226,Antibody
+NCT05400902,Fluorouracil,B493,
+NCT05400902,Sintilimab,B1337,
+NCT05400902,Bevacizumab,B167,
+NCT05885464,BEAM 201,B5601,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT05976997,Duvelisib,B901,Small Molecule
+NCT05976997,Chidamide,B9734,
+NCT05716516,Estradiol,B273,
+NCT05139056,Neural Stem Cells-expressing CRAd-S-pk7,,
+NCT05139056,Resection,,
+NCT05848999,UCLM-802,B3311,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT05843448,IO102 IO103,B3545,Subunit Vaccine
+NCT05843448,Pembrolizumab,B936,Antibody
+NCT05701709,SHR A2102,B5193,Antibody Drug Conjugate (ADC)
+NCT05371054,Venetoclax,B927,Small Molecule
+NCT05371054,Enitociclib,B1646,
+NCT05371054,Prednisone,B1979,
+NCT05754801,Coriolus Versicolor Extract,,
+NCT05754801,Placebo Control,,
+NCT05744921,Pozelimab,,
+NCT05744921,Cemdisiran,,
+NCT05661591,SHR-2554,B2938,Small Molecule
+NCT05661591,Fluconazole,B15,
+NCT05715398,BR 790,B2985,Small Molecule
+NCT05715398,Catequentinib,B1436,
+NCT05675813,Cyclophosphamide,B2818,Small Molecule
+NCT05675813,Doxorubicin,B1914,Antibody
+NCT05675813,Vincristine,B2083,
+NCT05675813,Prednisone,B1979,
+NCT05675813,Azacitidine,B322,
+NCT05675813,Selinexor,B1030,
+NCT05675813,Duvelisib,B901,
+NCT05675813,Tislelizumab,B1344,
+NCT05675813,Chidamide,B9734,
+NCT05716113,RD 13,B3149,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT05784870,Traditional Chinese Medicine Formulation,B11815,
+NCT05784870,Ferrous succinate,,
+NCT05722795,Imatinib,B2099,Small Molecule
+NCT05870995,Cladribine,B365,Small Molecule
+NCT05870995,Cytarabine,B2050,
+NCT05870995,Etoposide,B1463,
+NCT05870995,Venetoclax,B927,
+NCT05870995,Fludarabine,B346,
+NCT05870995,Busulfan,B2060,
+NCT05870995,Melphalan,B2073,
+NCT05870995,Total Marrow Irradiation,,
+NCT05679258,Daratumumab,B415,Antibody
+NCT05603559,Lutetium Lu 177 Vipivotide Tetraxetan,,
+NCT05603559,Lutetium Lu-177 PNT2002,,
+NCT05608785,Fidasimtamab,B4347,Antibody
+NCT05608785,Oxaliplatin,B1229,Small Molecule
+NCT05608785,Capecitabine,B474,
+NCT05608785,Osemitamab,B1792,
+NCT05608785,Benmelstobart,B1911,
+NCT05608785,Catequentinib,B1436,
+NCT05668767,Surufatinib,B1259,Small Molecule
+NCT05668767,Durvalumab,B977,Antibody
+NCT05668767,Etoposide,B1463,
+NCT05668767,Cisplatin,B49,
+NCT05668767,Carboplatin,B274,
+NCT05669807,Camrelizumab,B1309,Antibody
+NCT05669807,Nab-paclitaxel,B7744,Small Molecule
+NCT05669807,Irinotecan,B1679,
+NCT05990998,Gallium 68-DOTATATE,B3690,Radiopharmaceutical Imaging
+NCT05990998,68Ga-FAPI-46,B2955,
+NCT05990998,Positron Emission Tomography and Computed Tomography Scan,,
+NCT06350838,BCG Regimen,,
+NCT05198843,Dasatinib,B293,Small Molecule
+NCT05198843,Icosapent Ethyl,,
+NCT05208762,PF-08046054,B6023,Antibody Drug Conjugate (ADC)
+NCT05208762,Pembrolizumab,B936,Antibody
+NCT05425862,Pidnarulex,B2544,Small Molecule
+NCT05425862,Talazoparib,B928,
+NCT04892277,Autologous Anti-CD19 CAR-expressing T-lymphocytes IC19/1563,B1689,Small Molecule
+NCT04892277,Bendamustine,B2818,
+NCT04892277,Biospecimen Collection,B346,
+NCT04892277,Bone Marrow Aspiration,,
+NCT04892277,Bone Marrow Biopsy,,
+NCT04892277,Computed Tomography,,
+NCT04892277,Cyclophosphamide,,
+NCT04892277,Fludarabine,,
+NCT04892277,Magnetic Resonance Imaging,,
+NCT04892277,Positron Emission Tomography,,
+NCT05521412,[161 Tb]Tb PSMA I&T,B12065,Radiopharmaceutical Imaging
+NCT05489731,TAS 119,B2354,Small Molecule
+NCT05489731,osimertinib mesylate,B8852,
+NCT05285358,Cisplatin,B49,Small Molecule
+NCT05285358,Gemcitabine,B2079,
+NCT05285358,Nab-paclitaxel,B7744,
+NCT05285358,Questionnaire Administration,,
+NCT05322135,BAY 949392,B3276,Radiopharmaceutical Imaging
+NCT05322135,Carbon C 11 Glutamine,,
+NCT05496231,Human papillomavirus vaccine,B3475,
+NCT05496231,"Human Papillomavirus 9-valent Vaccine, Recombinant",B2983,
+NCT05779514,Mirabegron,B556,Small Molecule
+NCT05111574,Biospecimen Collection,B8690,Antibody
+NCT05111574,cabozantinib s-malate,B714,
+NCT05111574,Computed Tomography,,
+NCT05111574,Echocardiography,,
+NCT05111574,Magnetic Resonance Imaging,,
+NCT05111574,Nivolumab,,
+NCT05111574,Placebo Administration,,
+NCT05111574,Positron Emission Tomography,,
+NCT05491512,18F-Fluoromisonidazole,B49,Small Molecule
+NCT05491512,Radiation Therapy,B274,
+NCT05491512,Cisplatin,B493,
+NCT05491512,Carboplatin,B1250,
+NCT05491512,Fluorouracil,,
+NCT05491512,Paclitaxel,,
+NCT06469138,Bemcentinib,B1111,Small Molecule
+NCT05463601,Mecapegfilgrastim,B1765,Other Protein Therapy
+NCT05463601,Dalpiciclib,B1659,Small Molecule
+NCT05463601,Exemestane,B86,
+NCT05463601,Fulvestrant,B276,
+NCT05463601,Letrozole,B302,
+NCT05463601,Tamoxifen,B2062,
+NCT05406466,Tislelizumab,B1344,Antibody
+NCT05406466,Lenvatinib,B261,Small Molecule
+NCT05406466,Cryosurgery,,
+NCT05465343,Furmonertinib,B2403,Small Molecule
+NCT05480865,BBP 398,B4021,Small Molecule
+NCT05480865,Sotorasib,B1474,
+NCT04978727,SVN53-67-M57-KLH peptide vaccine,B2623,Subunit Vaccine
+NCT04978727,Sargramostim,B181,Other Protein Therapy
+NCT04978727,Incomplete Freund's adjuvant,B1603,Vaccine Adjuvant
+NCT04978727,Radiation Therapy,,
+NCT05186545,Surufatinib,B1259,Small Molecule
+NCT05186545,Fulvestrant,B276,
+NCT05186545,Chidamide,B9734,
+NCT05381038,Azacitidine,B322,Small Molecule
+NCT05381038,Docetaxel,B2814,
+NCT05381038,Paclitaxel,B1250,
+NCT05381038,Irinotecan,B1679,
+NCT05429398,Linperlisib,B1481,Small Molecule
+NCT05429398,Camrelizumab,B1309,Antibody
+NCT05362409,Aminolevulinic acid,B1965,
+NCT05362409,CV01-delivered ultrasound,,
+NCT04655391,bosutinib monohydrate,B8815,Small Molecule
+NCT04655391,Decitabine,B113,
+NCT04655391,enasidenib mesylate,B8943,
+NCT04655391,gilteritinib fumarate,B8848,
+NCT04655391,glasdegib maleate,B8673,
+NCT04655391,Ivosidenib,B1174,
+NCT04655391,Venetoclax,B927,
+NCT05600309,Favezelimab,B1325,Antibody
+NCT05600309,Pembrolizumab,B936,Small Molecule
+NCT05600309,Regorafenib,B526,
+NCT05600309,Tipiracil/trifluridine,B2936,
+NCT05085054,osimertinib mesylate,B8852,
+NCT05085054,Salvage Surgery,,
+NCT05389293,Mosunetuzumab,B1328,Antibody
+NCT05389293,Zanubrutinib,B1139,Small Molecule
+NCT05393804,Idecabtagene vicleucel,B1423,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT05393804,Ciltacabtagene autoleucel,B1674,
+NCT05393804,Leukapheresis,,
+NCT05393804,Lymphodepletion Therapy,,
+NCT05393804,Chimeric Antigen Receptor T-Cell Therapy,,
+NCT05479812,WTX-124,B4837,Other Protein Therapy
+NCT05479812,Pembrolizumab,B936,Antibody
+NCT05055063,Belantamab mafodotin,B1428,Antibody Drug Conjugate (ADC)
+NCT05263999,Itolizumab,,
+NCT05263999,Placebo,,
+NCT05135715,Disitamab vedotin,B1763,Antibody Drug Conjugate (ADC)
+NCT05198934,Sotorasib,B1474,Small Molecule
+NCT05198934,Panitumumab,B194,Antibody
+NCT05198934,Trifluridine,B43,
+NCT05198934,Tipiracil/trifluridine,B2936,
+NCT05198934,Regorafenib,B526,
+NCT05397184,Chimeric Antigen Receptor T-Cell Therapy,,
+NCT05327582,Durvalumab,B977,Antibody
+NCT05327582,Lenvatinib,B261,Small Molecule
+NCT05327582,Nab-paclitaxel,B7744,
+NCT05317325,Vaccine Therapy,B11777,Cancer Vaccine
+NCT05317325,Tumor antigen-pulsed DC vaccine - Sichuan University,,
+NCT04826016,Balixafortide,B1653,Engineered Protein Therapy
+NCT04826016,Eribulin,B387,Small Molecule
+NCT04826016,Nab-paclitaxel,B7744,
+NCT05315700,ORIC 114,B4328,Small Molecule
+NCT05024305,TWP-102,B5417,Antibody
+NCT05081193,Testosterone undecanoate,B602,Small Molecule
+NCT05081193,Enzalutamide,B25,
+NCT05231850,Tislelizumab,B1344,Antibody
+NCT05296772,Denenicokin,B620,Other Protein Therapy
+NCT05296772,Exenokine-21,B4335,Engineered Protein Therapy
+NCT05296772,Pembrolizumab,B936,Antibody
+NCT05302921,Cryoablation,B714,Antibody
+NCT05302921,Nivolumab,B480,
+NCT05302921,Ipilimumab,,
+NCT05636566,Sevoflurane,B100,Small Molecule
+NCT05636566,Propofol,B1822,
+NCT05636566,Dexmedetomidine,B2039,
+NCT05204628,XZP-3621,B4712,Small Molecule
+NCT05204628,Crizotinib,B1966,
+NCT04119830,Pembrolizumab,B936,Antibody
+NCT04119830,Questionnaire Administration,B623,Small Molecule
+NCT04119830,Rintatolimod,,
+NCT04591028,Indocyanine green,B361,Imaging
+NCT05239182,Elraglusib,B1684,Small Molecule
+NCT05239182,Retifanlimab,B1394,Antibody
+NCT05239182,Gemcitabine,B2079,
+NCT05239182,Nab-paclitaxel,B7744,
+NCT04965077,MIL 97,B3112,Antibody
+NCT05305859,Venetoclax,B927,Small Molecule
+NCT05305859,Chidamide,B9734,
+NCT05305859,Azacitidine,B322,
+NCT05111366,Benmelstobart,B1911,Antibody
+NCT05111366,catequentinib hydrochloride,B9013,
+NCT04956276,Bis-choline Tetrathiomolybdate,B1491,Small Molecule
+NCT04956276,Placebo Control,,
+NCT05796089,Thoracic Radiation Therapy,B1463,Small Molecule
+NCT05796089,Etoposide,B274,Antibody
+NCT05796089,Carboplatin,B49,
+NCT05796089,Cisplatin,B977,
+NCT05796089,Durvalumab,,
+NCT05183958,Stereotactic Body Radiation Therapy,B1309,Antibody
+NCT05183958,Normofractionated Radiotherapy,,
+NCT05183958,Camrelizumab,,
+NCT05183958,Chemotherapy,,
+NCT05067283,MK-1084,B5279,Small Molecule
+NCT05067283,Pembrolizumab,B936,Antibody
+NCT05067283,Carboplatin,B274,
+NCT05067283,Pemetrexed,B814,
+NCT05067283,Cetuximab,B164,
+NCT05067283,Oxaliplatin,B1229,
+NCT05067283,Folinic acid,B226,
+NCT05067283,Fluorouracil,B493,
+NCT05078671,Olaparib,B1818,Small Molecule
+NCT05078671,Cobicistat,B555,
+NCT05170334,Binimetinib,B949,Small Molecule
+NCT05170334,Belinostat,B1217,
+NCT04372927,Cisplatin,B49,Small Molecule
+NCT04372927,Durvalumab,B977,Antibody
+NCT04372927,Etoposide,B1463,
+NCT04372927,Hypofractionated Radiation Therapy,B814,
+NCT04372927,Pemetrexed,,
+NCT05155189,C CAR 031,B3953,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT05155189,Lenvatinib,B261,Small Molecule
+NCT05155189,Anti-PD-L1 Monoclonal Antibody,,
+NCT04837196,ASP 7517,B4076,Cell Therapy
+NCT04837196,Pembrolizumab,B936,Antibody
+NCT05114720,Moxifloxacin,B952,Small Molecule
+NCT05114720,Docetaxel,B2814,
+NCT05114720,Nab-paclitaxel,B7744,
+NCT05114720,Cyclophosphamide,B2818,
+NCT05114720,Doxorubicin,B1914,
+NCT05114720,Placebo Control,,
+NCT05001347,Uliledlimab,B1632,Antibody
+NCT04999540,Tucidinostat,B1065,Small Molecule
+NCT04999540,Fulvestrant,B276,
+NCT05627778,Gallium Ga-68 gozetotide,B3880,Radiopharmaceutical Imaging
+NCT05627778,68Ga-P15-041,B5858,
+NCT04337177,Irinotecan,B1679,Small Molecule
+NCT04337177,Temozolomide,B2056,
+NCT04891809,Isatuximab,B1027,Antibody
+NCT04891809,Lenalidomide,B2071,Small Molecule
+NCT04891809,Dexamethasone,B1128,
+NCT05061537,PF-07263689,B6343,Oncolytic Virus
+NCT05061537,Sasanlimab,B1422,Antibody
+NCT05083481,ASP1570,B3801,Small Molecule
+NCT05083481,Pembrolizumab,B936,Antibody
+NCT05008224,Pembrolizumab,B936,Antibody
+NCT05008224,Doxorubicin,B1914,Small Molecule
+NCT05008224,Vinblastine,B355,
+NCT05008224,Dacarbazine,B1647,
+NCT05008224,Bleomycin,B1205,
+NCT05008224,Etoposide,B1463,
+NCT05008224,Cyclophosphamide,B2818,
+NCT05008224,Vincristine,B2083,
+NCT05008224,Procarbazine,B267,
+NCT05008224,Prednisone,B1979,
+NCT04933903,Ipilimumab,B480,Antibody
+NCT04933903,Nivolumab,B714,
+NCT04933903,Stereotactic Body Radiation Therapy,,
+NCT04982900,Furmonertinib,B2403,Small Molecule
+NCT04982900,Placebo Control,,
+NCT04278651,Ferumoxytol,B202,Small Molecule
+NCT04278651,Ferrous sulfate,B105,
+NCT04985851,Durvalumab,B977,Antibody
+NCT04985851,Catequentinib,B1436,Small Molecule
+NCT04003896,Abemaciclib,B980,Small Molecule
+NCT05017012,Subcutaneous Pembrolizumab,B5520,Antibody
+NCT05017012,Pembrolizumab,B936,Small Molecule
+NCT05017012,Pemetrexed,B814,
+NCT05017012,Carboplatin,B274,
+NCT05017012,Paclitaxel,B1250,
+NCT05017012,Nab-paclitaxel,B7744,
+NCT05017012,Axitinib,B262,
+NCT05017012,Cisplatin,B49,
+NCT05039931,GNC 035,B4281,Antibody
+NCT05002270,Glecirasib,B1847,Small Molecule
+NCT05002270,Cetuximab,B164,Antibody
+NCT05103891,Binimetinib,B949,Small Molecule
+NCT05078138,Epoetin alfa,B155,Other Protein Therapy
+NCT04826107,DP 303c,B3943,Antibody Drug Conjugate (ADC)
+NCT04826107,PD-1/PD-L1 inhibitor,,
+NCT04955886,Surufatinib,B1259,Small Molecule
+NCT04955886,Toripalimab,B1346,Antibody
+NCT04807166,Catequentinib,B1436,Small Molecule
+NCT04807166,Paclitaxel,B1250,
+NCT04807166,Carboplatin,B274,
+NCT04877613,Fludarabine,B346,Small Molecule
+NCT04877613,Cyclophosphamide,B2818,
+NCT04877613,Autologous Anti-GFRa4 CAR-TCR-zeta-4-1BB-expressing T-cells,,
+NCT05075122,Pembrolizumab,B936,Antibody
+NCT05075122,UV1 Telomerase Peptide Vaccine,B181,Other Protein Therapy
+NCT05075122,Sargramostim,,
+NCT04517227,Durvalumab,B977,Antibody
+NCT04517227,Transarterial Chemoembolization,,
+NCT04517227,Ablation Therapy,,
+NCT04924101,Pembrolizumab,B936,Antibody
+NCT04924101,MK-4830,B4637,Small Molecule
+NCT04924101,Boserolimab,B1787,
+NCT04924101,Lenvatinib,B261,
+NCT04924101,Etoposide,B1463,
+NCT04924101,Cisplatin,B49,
+NCT04924101,Carboplatin,B274,
+NCT04898634,Pasritamig,B5933,Antibody
+NCT04906395,leuprolide acetate,B9379,Small Molecule
+NCT04906395,Tamoxifen,B2062,
+NCT04906395,Letrozole,B302,
+NCT04906395,Anastrozole,B289,
+NCT04906395,Exemestane,B86,
+NCT04937972,Retlirafusp alfa,B1790,Engineered Protein Therapy
+NCT04937972,Fuzuloparib,B2371,Small Molecule
+NCT04946890,MRX-2843,B1604,Small Molecule
+NCT04961788,Toripalimab,B1346,Antibody
+NCT04961788,Oxaliplatin,B1229,Small Molecule
+NCT04961788,Gemcitabine,B2079,
+NCT04846920,Belzutifan,B1486,Small Molecule
+NCT04808570,TQ-B3525,B3089,Small Molecule
+NCT04717531,Pyrotinib,B1071,Small Molecule
+NCT04717531,Trastuzumab,B168,Antibody
+NCT04717531,Pertuzumab,B538,
+NCT04717531,Docetaxel,B2814,
+NCT04717531,Epirubicin,B1236,
+NCT04717531,Cyclophosphamide,B2818,
+NCT04878692,Cream Dosage Form,,
+NCT04938297,Rituximab,B163,Antibody
+NCT04938297,Lenalidomide,B2071,Small Molecule
+NCT04938297,Zanubrutinib,B1139,
+NCT04902885,Trilaciclib,B1132,Small Molecule
+NCT04902885,Carboplatin,B274,
+NCT04902885,Etoposide,B1463,
+NCT04902885,Topotecan,B2067,
+NCT04902885,Placebo Control,,
+NCT06669013,Dinutuximab beta,B1912,Antibody
+NCT04690595,Autologous BAFFR-targeting CAR T Cells,,
+NCT05893654,Melphalan,B2073,Small Molecule
+NCT05893654,Brachytherapy,,
+NCT04912765,Nivolumab,B714,Antibody
+NCT04912765,Neoantigen-loaded Autologous Dendritic Cell Vaccine,,
+NCT04511078,Panitumumab-IRDye800,,
+NCT04868747,Lidocaine,B2044,Small Molecule
+NCT04868747,Gastrectomy,B93,
+NCT04868747,Sodium chloride,,
+NCT04954001,FCN 159,B6549,Small Molecule
+NCT04649476,Camrelizumab,B1309,Antibody
+NCT04649476,Docetaxel,B2814,Small Molecule
+NCT04649476,Cisplatin,B49,
+NCT04649476,Fluorouracil,B493,
+NCT04965155,Isatuximab,B1027,Antibody
+NCT04965155,Dexamethasone,B1128,Small Molecule
+NCT04731467,CM 24,B3630,Antibody
+NCT04731467,Nivolumab,B714,Small Molecule
+NCT04731467,Nab-paclitaxel,B7744,
+NCT04731467,Gemcitabine,B2079,
+NCT04731467,Eculizumab,B195,
+NCT04731467,Fluorouracil,B493,
+NCT04731467,Liposome Vesicle,,
+NCT04749394,Camrelizumab,B1309,Antibody
+NCT04749394,Rivoceranib,B948,Small Molecule
+NCT04508309,Human papillomavirus 16/18 vaccine recombinant bivalent Xiamen Innovax,B4948,
+NCT04508309,"Human Papillomavirus 9-valent Vaccine, Recombinant",B2983,
+NCT04923529,Tipiracil/trifluridine,B2936,Small Molecule
+NCT04721015,ABBV-637,B3082,Antibody Drug Conjugate (ADC)
+NCT04721015,Docetaxel,B2814,Small Molecule
+NCT04721015,Osimertinib,B991,
+NCT05143112,Allogeneic Anti-CD19 T-cells ThisCART19A,,
+NCT04709731,Ponatinib,B64,Small Molecule
+NCT04688983,Ponatinib,B64,Small Molecule
+NCT04688983,Blinatumomab,B406,Antibody
+NCT04688983,Imatinib,B2099,
+NCT04471974,ZEN 3694,B2841,Small Molecule
+NCT04471974,Enzalutamide,B25,Antibody
+NCT04471974,Pembrolizumab,B936,
+NCT04640246,TBX-3400,B3374,Cell Therapy
+NCT04640246,Blood Transfusion,,
+NCT04942730,Fludarabine,B346,Small Molecule
+NCT04942730,bendamustine hydrochloride,B9064,
+NCT04942730,Busulfan,B2060,
+NCT04942730,Cyclophosphamide,B2818,
+NCT04942730,Mycophenolate mofetil,B310,
+NCT04942730,Tacrolimus,B2846,
+NCT04943757,bendamustine hydrochloride,B9064,Small Molecule
+NCT04943757,Cyclophosphamides,B3286,
+NCT04890392,Tislelizumab,B1344,Antibody
+NCT04890392,Gimeracil/oteracil/tegafur,B2855,Small Molecule
+NCT04890392,Oxaliplatin,B1229,
+NCT04890392,Surgical Procedure,,
+NCT05906615,Lidocaine,B2044,Small Molecule
+NCT04634071,Varenicline,B2773,Small Molecule
+NCT04634071,Bupropion,B2081,
+NCT04634071,Long-acting Nicotine Replacement Therapy,,
+NCT04634071,Counseling,,
+NCT04605185,Donafenib,B2802,Small Molecule
+NCT04605185,Toripalimab,B1346,Antibody
+NCT05549778,Polaprezinc,B853,Small Molecule
+NCT05549778,Abiraterone,B860,
+NCT04622566,Lenvatinib,B261,Small Molecule
+NCT04622566,Pembrolizumab,B936,Antibody
+NCT04622566,Surgical Procedure,,
+NCT04686383,CAL056 mesylate,B3316,Small Molecule
+NCT04493060,Dostarlimab,B1415,Antibody
+NCT04493060,Niraparib,B33,Small Molecule
+NCT04683354,Tunlametinib,B1757,Small Molecule
+NCT04650451,Chimeric Antigen Receptor T-Cell Therapy,,
+NCT05304754,Interleukin-15,B3878,Other Protein Therapy
+NCT05304754,NK cells stimulated ex vivo with IL-15,B12054,Cell Therapy
+NCT05304754,Alloreactive NK cells - Instituto de InvestigaciÃ³n Hospital Universitario La Paz,B11992,
+NCT04532281,Anti-CD19 CAR T Cells Preparation,,
+NCT04602689,Fibrinogen Human,B177,Small Molecule
+NCT04602689,Aprotinin,,
+NCT04602689,Thrombin,,
+NCT04602689,Calcium Chloride,,
+NCT04501094,Bintrafusp alfa,B1389,Engineered Protein Therapy
+NCT04225676,Tisagenlecleucel,B971,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT04614636,FT538,B5013,Cell Therapy
+NCT04614636,Cyclophosphamide,B2818,Small Molecule
+NCT04614636,Fludarabine,B346,Antibody
+NCT04614636,Daratumumab,B415,
+NCT04614636,Elotuzumab,B418,
+NCT04604132,Derazantinib,B1257,Small Molecule
+NCT04604132,Paclitaxel,B1250,Antibody
+NCT04604132,Ramucirumab,B449,
+NCT04592653,Nemvaleukin-alfa,B2688,Other Protein Therapy
+NCT04592653,Pembrolizumab,B936,Antibody
+NCT04552769,Abemaciclib,B980,Small Molecule
+NCT04566380,Nivolumab,B714,Antibody
+NCT04566380,Oxaliplatin,B1229,Small Molecule
+NCT04566380,Gimeracil/oteracil/tegafur,B2855,
+NCT04566380,Capecitabine,B474,
+NCT04566380,Bevacizumab,B167,
+NCT04566380,Temozolomide,B2056,
+NCT04459663,Toripalimab,B1346,Antibody
+NCT04459663,Axitinib,B262,Small Molecule
+NCT04512417,Camrelizumab,B1309,Antibody
+NCT04512417,Radiation Therapy,,
+NCT04398108,Margetuximab,B836,Antibody
+NCT04398108,Capecitabine,B474,Small Molecule
+NCT04398108,Vinorelbine,B1929,
+NCT04398108,Gemcitabine,B2079,
+NCT04189107,Dexamethasone,B1128,Small Molecule
+NCT04189107,Placebo Control,,
+NCT04344158,Penpulimab,B1279,Antibody
+NCT04344158,catequentinib hydrochloride,B9013,
+NCT04344158,sorafenib tosylate,B8463,
+NCT04435197,Pembrolizumab,B936,Antibody
+NCT05513612,Autologous CAR-T Cells,B346,Small Molecule
+NCT05513612,Fludarabine,B2818,
+NCT05513612,Cyclophosphamide,,
+NCT04493125,Mosapride,,
+NCT04493125,Placebo Control,,
+NCT04379739,Camrelizumab,B1309,Antibody
+NCT04469075,clindamycin phosphate,B8613,
+NCT04469075,triamcinolone acetonide,B8506,
+NCT04433221,Multiple sarcoma-specific CAR-T cells - Shenzhen Geno-Immune Medical Institute,B12022,
+NCT04433221,sarcoma vaccines - Shenzhen Geno-Immune Medical Institute,B12023,
+NCT06540937,Leflunomide,B2103,Small Molecule
+NCT04329949,Relacorilant,B1209,Small Molecule
+NCT04329949,Nab-paclitaxel,B7744,
+NCT04427774,Surufatinib,B1259,Small Molecule
+NCT04427774,Sintilimab,B1337,Antibody
+NCT04992988,Toripalimab,B1346,Antibody
+NCT04314089,GT-103,B6085,Antibody
+NCT04400383,AB 011,B6399,Antibody
+NCT04400383,Moxifloxacin,B952,Small Molecule
+NCT04400383,Nab-paclitaxel,,
+NCT04383977,Rivoceranib,B948,Small Molecule
+NCT04383977,Etoposide,B1463,
+NCT04334174,Brentuximab vedotin,B407,Antibody Drug Conjugate (ADC)
+NCT04275713,Metformin,B298,Small Molecule
+NCT04275713,Cisplatin,B49,
+NCT04426669,Cyclophosphamide,B2818,Small Molecule
+NCT04426669,Mesna,B2825,Other Protein Therapy
+NCT04426669,Fludarabine,B346,
+NCT04426669,Tumor Infiltrating Lymphocyte,B136,
+NCT04426669,Aldesleukin,,
+NCT04272957,HMPL-306,B4358,Small Molecule
+NCT04186845,18F-rhPSMA 7.3 PET/CT Scan,,
+NCT04353102,YH 002,B4291,Antibody
+NCT04279561,Computed Tomography,B3880,Radiopharmaceutical Imaging
+NCT04279561,Gallium Ga-68 gozetotide,,
+NCT04279561,Positron Emission Tomography,,
+NCT04134884,Talazoparib,B928,Small Molecule
+NCT04134884,Cedazuridine/decitabine,B3021,
+NCT04102020,Venetoclax,B927,Small Molecule
+NCT04102020,Azacitidine,B322,
+NCT03996473,Radium 223 chloride,B2869,Small Molecule
+NCT03996473,Pembrolizumab,B936,Antibody
+NCT04319263,BCG vaccine,B722,Live biotherapeutics
+NCT05999994,Ramucirumab,B449,Antibody
+NCT05999994,Cyclophosphamide,B2818,Small Molecule
+NCT05999994,Vinorelbine,B1929,
+NCT05999994,Gemcitabine,B2079,
+NCT05999994,Docetaxel,B2814,
+NCT05999994,Abemaciclib,B980,
+NCT05999994,Irinotecan,B1679,
+NCT05999994,Temozolomide,B2056,
+NCT04192253,Paclitaxel,B1250,Small Molecule
+NCT04192253,Carboplatin,B274,
+NCT04187456,Savolitinib,B988,Small Molecule
+NCT04187456,Midazolam,B1992,
+NCT04132050,fostamatinib disodium,B8680,
+NCT04132050,Placebo Control,,
+NCT04193904,CJRB 102,B3955,Small Molecule
+NCT04193904,Hypofractionated Radiation Therapy,,
+NCT04187352,Sugemalimab,B1529,Antibody
+NCT04187352,Fluorouracil,B493,Small Molecule
+NCT04187352,Cisplatin,B49,
+NCT04187352,Placebo Control,,
+NCT04200417,Ethiodized oil,B138,Small Molecule
+NCT04200417,Mitomycin,B13,
+NCT04200417,Chemoembolization,,
+NCT04200417,Tris-acryl Gelatin Microspheres,,
+NCT03935893,Aldesleukin,B136,Other Protein Therapy
+NCT03935893,Tumor Infiltrating Lymphocyte,B346,Small Molecule
+NCT03935893,Fludarabine,B2818,
+NCT03935893,Cyclophosphamide,,
+NCT04133337,Rivoceranib,B948,Small Molecule
+NCT04133337,Camrelizumab,B1309,Antibody
+NCT03984448,Biospecimen Collection,B2818,Small Molecule
+NCT03984448,Bone Marrow Biopsy,B9124,Antibody
+NCT03984448,Computed Tomography,B1463,
+NCT03984448,Cyclophosphamide,B1979,
+NCT03984448,doxorubicin hydrochloride,B163,
+NCT03984448,Etoposide,B927,
+NCT03984448,Lumbar Puncture,B9307,
+NCT03984448,Positron Emission Tomography,,
+NCT03984448,Prednisone,,
+NCT03984448,Rituximab,,
+NCT03984448,Venetoclax,,
+NCT03984448,vincristine sulfate,,
+NCT04865289,Lenvatinib,B261,Small Molecule
+NCT04865289,Pembrolizumab,B936,Antibody
+NCT04865289,Paclitaxel,B1250,
+NCT04865289,Carboplatin,B274,
+NCT04074187,Caplacizumab,B1988,Small Molecule
+NCT04074187,Plasmapheresis,B266,Antibody
+NCT04074187,Methylprednisolone,B163,
+NCT04074187,Prednisolone,,
+NCT04074187,Rituximab,,
+NCT03994796,Abemaciclib,B980,Small Molecule
+NCT03994796,Paxalisib,B1112,
+NCT03994796,Entrectinib,B534,
+NCT03994796,Adagrasib,B1500,
+NCT03857841,Dulbecco's Phosphate-Buffered Saline,,
+NCT03792763,Denosumab,B235,Antibody
+NCT03792763,Placebo Control,,
+NCT04050462,Nivolumab,B714,Antibody
+NCT04050462,Cabiralizumab,B1307,
+NCT04050462,HuMax IL8,B2718,
+NCT04021368,RVU 120,B3760,Small Molecule
+NCT04139772,Docetaxel,B2814,Small Molecule
+NCT04139772,Prednisone,B1979,
+NCT04139772,Abiraterone acetate,B877,
+NCT04139772,Enzalutamide,B25,
+NCT04043494,Cyclophosphamide,B2818,Small Molecule
+NCT04043494,Cytarabine,B2050,Other Protein Therapy
+NCT04043494,Dexamethasone,B1128,
+NCT04043494,Daunorubicin,B476,
+NCT04043494,Doxorubicin,B1914,
+NCT04043494,Ifosfamide,B8,
+NCT04043494,Mercaptopurine,B2978,
+NCT04043494,Methotrexate,B997,
+NCT04043494,Pegaspargase,B675,
+NCT04043494,Prednisone,B1979,
+NCT04043494,Prednisolone,B266,
+NCT04043494,Tioguanine,B2887,
+NCT04043494,Vincristine,B2083,
+NCT04043494,Vindesine,B2787,
+NCT04439890,catequentinib hydrochloride,B9013,Small Molecule
+NCT04439890,Carboplatin,B274,
+NCT04439890,pemetrexed disodium,B8763,
+NCT04439890,Placebo Control,,
+NCT05585645,Darbepoetin alfa,B156,Other Protein Therapy
+NCT03892018,Oral Paclitaxel + Encequidar - Hanmi,B2557,Small Molecule
+NCT03984097,Mezagitamab,B1339,Antibody
+NCT03984097,Lenalidomide,B2071,Small Molecule
+NCT03984097,Dexamethasone,B1128,
+NCT03984097,Bortezomib,B958,
+NCT03984097,Pomalidomide,B1446,
+NCT03977194,Carboplatin,B274,Small Molecule
+NCT03977194,Paclitaxel,B1250,Antibody
+NCT03977194,Atezolizumab,B1084,
+NCT03492671,Gemcitabine,B2079,Small Molecule
+NCT03492671,Nab-paclitaxel,B7744,
+NCT03492671,Stereotactic Body Radiation Therapy,,
+NCT04025593,Cyclophosphamide,B2818,Small Molecule
+NCT04025593,Rituximab,B163,Antibody
+NCT04025593,Doxorubicin,B1914,
+NCT04025593,Vincristine,B2083,
+NCT04025593,Prednisone,B1979,
+NCT04025593,Ibrutinib,B499,
+NCT04025593,Lenalidomide,B2071,
+NCT04025593,Chidamide,B9734,
+NCT04025593,Decitabine,B113,
+NCT03933735,Etentamig,B11356,Antibody
+NCT04121507,Emtricitabine,B2078,Small Molecule
+NCT04121507,Allogeneic Stem Cell Transplantation,B3914,
+NCT04121507,Bone Marrow Biopsy,,
+NCT04121507,Calcium trisodium pentetate,,
+NCT04121507,TC,,
+NCT03983759,Sintilimab,B1337,Antibody
+NCT04045847,Autologous Anti-CD147 CAR T-cells,,
+NCT03795597,Carfilzomib,B1471,Engineered Protein Therapy
+NCT03795597,Busulfan,B2060,Small Molecule
+NCT03795597,Melphalan,B2073,
+NCT03930953,Golcadomide,B1752,Small Molecule
+NCT03930953,Rituximab,B163,Antibody
+NCT03930953,Obinutuzumab,B443,
+NCT03930953,Tafasitamab,B1396,
+NCT03930953,Valemetostat,B1556,
+NCT03910387,Gemcitabine,B2079,Small Molecule
+NCT03910387,Nab-paclitaxel,B7744,
+NCT03910387,telotristat ethyl,B9338,
+NCT04356430,Abiraterone acetate,B877,Small Molecule
+NCT04356430,Laparoscopic Radical Prostatectomy with Robotics,B1979,
+NCT04356430,Prednisone,B121,
+NCT04356430,Goserelin,,
+NCT03924986,Tislelizumab,B1344,Antibody
+NCT03924986,Placebo Control,B2079,Small Molecule
+NCT03924986,Gemcitabine,B49,
+NCT03924986,Cisplatin,,
+NCT03818061,Atezolizumab,B1084,Antibody
+NCT03818061,Bevacizumab,B167,
+NCT03802058,Nab-paclitaxel,B7744,Small Molecule
+NCT03802058,Carboplatin,B274,
+NCT03802058,Thoracic Radiation Therapy,,
+NCT03764137,Panitumumab,B194,Antibody
+NCT03825744,eltrombopag olamine,B9032,
+NCT03825744,Placebo Control,,
+NCT03825744,Best Practice,,
+NCT03754933,Purine nucleoside phosphorylase,B3968,Gene Therapy
+NCT03754933,fludarabine phosphate,B8555,
+NCT03967938,Olaparib,B1818,Small Molecule
+NCT03671811,Megestrol acetate,B9385,
+NCT03671811,Pterostilbene,,
+NCT03486197,Laboratory Biomarker Analysis,B936,Antibody
+NCT03486197,Pembrolizumab,,
+NCT03486197,Radiation Therapy,,
+NCT03724968,Nivolumab,B714,Antibody
+NCT03724968,Relatlimab,B1199,
+NCT03724968,Ipilimumab,B480,
+NCT03851237,Copper Cu 64-DOTA-ECL1i,B3914,Small Molecule
+NCT03851237,Calcium trisodium pentetate,,
+NCT05728632,Nebivolol,B1445,Small Molecule
+NCT05728632,Placebo Control,,
+NCT03616886,Paclitaxel,B1250,Small Molecule
+NCT03616886,Carboplatin,B274,Antibody
+NCT03616886,Durvalumab,B977,
+NCT03616886,Oleclumab,B1190,
+NCT03819465,Durvalumab,B977,Antibody
+NCT03819465,Danvatirsen,B1315,Antisense Oligonucleotide (ASO)
+NCT03819465,Oleclumab,B1190,Small Molecule
+NCT03819465,Volrustomig,B1786,
+NCT03819465,Pemetrexed,B814,
+NCT03819465,Carboplatin,B274,
+NCT03819465,Gemcitabine,B2079,
+NCT03819465,Cisplatin,B49,
+NCT03819465,Nab-paclitaxel,B7744,
+NCT03819465,Rilvegostomig,B1871,
+NCT03755141,Trastuzumab,B168,Antibody
+NCT03298945,Bowel Preparation,,
+NCT03298945,Macrogol 3350-Based Iso-Osmotic Laxative,,
+NCT03596281,Pembrolizumab,B936,Antibody
+NCT03596281,Bevacizumab,B167,Small Molecule
+NCT03596281,Pegylated liposomal doxorubicin,B2819,
+NCT03579446,Hydrocodone Measurement,B1153,Small Molecule
+NCT03579446,Hydromorphone,B2007,
+NCT03579446,Levorphanol Measurement,B1993,
+NCT03579446,Morphine,B2105,
+NCT03579446,Oxycodone,,
+NCT03579446,Oxymorphone,,
+NCT03579446,Questionnaire Administration,,
+NCT03663166,Thoracic Radiation Therapy,B49,Small Molecule
+NCT03663166,Cisplatin,B1463,Antibody
+NCT03663166,Etoposide,B274,
+NCT03663166,Carboplatin,B1250,
+NCT03663166,Paclitaxel,B814,
+NCT03663166,Pemetrexed,B480,
+NCT03663166,Ipilimumab,B714,
+NCT03663166,Nivolumab,,
+NCT03513484,Azacitidine,B322,Small Molecule
+NCT03513484,Laboratory Biomarker Analysis,B1705,
+NCT03513484,Nintedanib,,
+NCT03664687,Zoledronic acid,B2822,Small Molecule
+NCT03706547,Anti-CD19/BCMA bispecific CAR-T cell therapy - Hrain Biotechnology,B4482,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT03706547,Fludarabine,B346,Small Molecule
+NCT03706547,Cyclophosphamide,B2818,
+NCT03714490,Hydrocortisone,B1133,Small Molecule
+NCT03714490,Capecitabine,B474,
+NCT03714490,Chemoradiotherapy,B1229,
+NCT03714490,Oxaliplatin,,
+NCT03714490,Surgical Procedure,,
+NCT03646461,Ibrutinib,B499,Small Molecule
+NCT03646461,Cetuximab,B164,Antibody
+NCT03646461,Nivolumab,B714,
+NCT03708328,RG7769,B1550,Antibody
+NCT03689699,Nivolumab,B714,Antibody
+NCT03689699,Degarelix,B1231,Engineered Protein Therapy
+NCT03689699,HuMax IL8,B2718,
+NCT03715517,Lidocaine,B2044,Small Molecule
+NCT03715517,Thoracic Epidural Analgesia,B2007,
+NCT03715517,Morphine,B39,
+NCT03715517,Spinal Block,B1153,
+NCT03715517,Bupivacaine,,
+NCT03715517,Hydromorphone,,
+NCT03011671,Acetazolamide,B537,Small Molecule
+NCT03011671,Temozolomide,B2056,
+NCT03707093,ADG 106,B2590,Antibody
+NCT03090880,Tinzaparin sodium,B134,Small Molecule
+NCT03457142,Abatacept,B192,Engineered Protein Therapy
+NCT03457142,Dexamethasone,B1128,Small Molecule
+NCT03457142,Ixazomib citrate,B8740,
+NCT03457142,Laboratory Biomarker Analysis,,
+NCT03587038,disufenton sodium,B9358,Small Molecule
+NCT03587038,Temozolomide,B2056,
+NCT03587038,Photon Beam Radiation Therapy,,
+NCT03664895,leuprolide acetate,B9379,
+NCT03664895,goserelin acetate,B8328,
+NCT03600467,Seviteronel,B961,Small Molecule
+NCT03600467,Dexamethasone,B1128,
+NCT03580928,Venetoclax,B927,Small Molecule
+NCT03580928,Obinutuzumab,B443,Antibody
+NCT03580928,Acalabrutinib,B1096,
+NCT03617003,Padeliporfin,B1493,Small Molecule
+NCT03617003,Endoscopic Procedure,,
+NCT03265717,HTERT DNA vaccine Invectys,B2600,Cancer Vaccine
+NCT03600129,Quadratus Lumborum Block,B20,Small Molecule
+NCT03600129,Ropivacaine,B93,
+NCT03600129,Sodium chloride,,
+NCT03363867,Atezolizumab,B1084,Antibody
+NCT03363867,Bevacizumab,B167,Small Molecule
+NCT03363867,Cobimetinib,B787,
+NCT03574402,Abivertinib Maleate Anhydrous,B69,Small Molecule
+NCT03574402,Afatinib,B1966,Antibody
+NCT03574402,Crizotinib,B1224,
+NCT03574402,Ensartinib,B9734,
+NCT03574402,Chidamide,B8883,
+NCT03574402,pyrotinib dimaleate,B2342,
+NCT03574402,Zorifertinib,B3633,
+NCT03574402,Pirotinib,B662,
+NCT03574402,Nimotuzumab,B814,
+NCT03574402,Pemetrexed,B49,
+NCT03574402,Cisplatin,B1337,
+NCT03574402,Sintilimab,B2079,
+NCT03574402,Gemcitabine,B274,
+NCT03574402,Carboplatin,,
+NCT03516591,Vixtimotamab,B2452,Antibody
+NCT03535727,Nab-paclitaxel,B7744,Small Molecule
+NCT03535727,Gemcitabine,B2079,
+NCT03535727,Capecitabine,B474,
+NCT03535727,Cisplatin,B49,
+NCT03535727,Irinotecan,B1679,
+NCT03483675,Immunosuppressive Therapy,,
+NCT03529266,Fibrin Sealant,,
+NCT03529266,Surgical Procedure,,
+NCT03410693,Rogaratinib,B1143,Small Molecule
+NCT03410693,Docetaxel,B2814,
+NCT03410693,Paclitaxel,B1250,
+NCT03410693,Vinflunine,B774,
+NCT03533582,Carboplatin,B274,Small Molecule
+NCT03533582,Cisplatin,B49,
+NCT03533582,Doxorubicin,B1914,
+NCT03533582,Etoposide,B1463,
+NCT03533582,Fluorouracil,B493,
+NCT03533582,Gemcitabine,B2079,
+NCT03533582,Irinotecan,B1679,
+NCT03533582,Laboratory Biomarker Analysis,B1229,
+NCT03533582,Oxaliplatin,B270,
+NCT03533582,Resection,B9307,
+NCT03533582,Sorafenib,,
+NCT03533582,vincristine sulfate,,
+NCT03473756,Rogaratinib,B1143,Small Molecule
+NCT03473756,Atezolizumab,B1084,Antibody
+NCT03544125,Durvalumab,B977,Antibody
+NCT03544125,Olaparib,B1818,Small Molecule
+NCT03245554,Propranolol,B872,Small Molecule
+NCT04263298,Fulvestrant,B276,Small Molecule
+NCT04263298,Capecitabine,B474,
+NCT03341520,Obinutuzumab,B443,Antibody
+NCT03341520,Low Dose Radiation Therapy,,
+NCT03464201,Enzalutamide,B25,Small Molecule
+NCT03239392,EQ 101,B4350,Engineered Protein Therapy
+NCT03488225,Cyclophosphamide,B2818,Small Molecule
+NCT03488225,Cytarabine,B2050,Antibody Drug Conjugate (ADC)
+NCT03488225,Dexamethasone,B1128,Antibody
+NCT03488225,doxorubicin hydrochloride,B9124,
+NCT03488225,Inotuzumab ozogamicin,B686,
+NCT03488225,Laboratory Biomarker Analysis,B8438,
+NCT03488225,leucovorin calcium,B2978,
+NCT03488225,Mercaptopurine,B997,
+NCT03488225,Methotrexate,B201,
+NCT03488225,Ofatumumab,B1979,
+NCT03488225,Prednisone,B163,
+NCT03488225,Rituximab,B9307,
+NCT03488225,vincristine sulfate,,
+NCT03492931,Ticagrelor,,
+NCT02876640,Biospecimen Collection,,
+NCT02876640,Retinoid 9cUAB30,,
+NCT02876640,Therapeutic Conventional Surgery,,
+NCT03418168,Molidustat,,
+NCT03402230,Broccoli Sprout/Broccoli Seed Extract Supplement,,
+NCT03402230,Laboratory Biomarker Analysis,,
+NCT03402230,Questionnaire Administration,,
+NCT03407300,Docetaxel,B2814,Small Molecule
+NCT03395873,Decitabine,B113,Small Molecule
+NCT03395873,Avelumab,B1121,Antibody
+NCT03390062,Rivoceranib,B948,Small Molecule
+NCT03164772,Durvalumab,B977,Antibody
+NCT03164772,Tremelimumab,B692,Cancer Vaccine
+NCT03164772,CV 9202,B3361,
+NCT03164772,Intradermal Route of Administration,,
+NCT03231176,Varlitinib,B566,Small Molecule
+NCT03231176,Capecitabine,B474,
+NCT03315364,Paclitaxel,B1250,Small Molecule
+NCT03350477,Ablation Therapy,,
+NCT03350477,Qilisheng Immunoregulatory Oral Solution,,
+NCT03298893,Nivolumab,B714,Antibody
+NCT03298893,Cisplatin,B49,Small Molecule
+NCT03298893,Radiation Therapy,,
+NCT03362723,RG7388,B849,Small Molecule
+NCT03352947,Dabrafenib,B542,Small Molecule
+NCT03352947,Trametinib,B575,
+NCT03427242,Rivoceranib,B948,Small Molecule
+NCT02570958,Indocyanine green,B361,Imaging
+NCT02570958,Wedge Excision,,
+NCT02570958,Lobectomy,,
+NCT02570958,Segmentectomy,,
+NCT03222609,Ruxolitinib,B481,Small Molecule
+NCT03222609,Navitoclax,B1453,
+NCT03106779,Asciminib,B1240,Small Molecule
+NCT03106779,Bosutinib,B889,
+NCT02760953,Cryosurgery,B1236,Small Molecule
+NCT02760953,Epirubicin,,
+NCT03233347,Brentuximab vedotin,B407,Antibody Drug Conjugate (ADC)
+NCT03233347,Dacarbazine,B1647,Small Molecule
+NCT03233347,Doxorubicin,B1914,Antibody
+NCT03233347,Laboratory Biomarker Analysis,B714,
+NCT03233347,Nivolumab,B355,
+NCT03233347,Vinblastine,,
+NCT03168100,Elotuzumab,B418,Antibody
+NCT03168100,Lenalidomide,B2071,Small Molecule
+NCT03168100,Dexamethasone,B1128,
+NCT03168100,Bortezomib,B958,
+NCT03256071,Decitabine,B113,Small Molecule
+NCT03256071,Semustine,B264,
+NCT03256071,Cytarabine,B2050,
+NCT03256071,Busulfan,B2060,
+NCT03256071,Cyclophosphamide,B2818,
+NCT03288493,Rimiducid,B870,Small Molecule
+NCT03045653,Tamoxifen,B2062,Small Molecule
+NCT03280264,Evocalcet,B1293,Small Molecule
+NCT03194932,Venetoclax,B927,Small Molecule
+NCT03194932,Cytarabine,B2050,
+NCT03194932,Idarubicin,B41,
+NCT03194932,Triple Intrathecal Chemotherapy,B322,
+NCT03194932,Azacitidine,,
+NCT03950141,Rivoceranib,B948,Small Molecule
+NCT03950141,Gimeracil/oteracil/tegafur,B2855,
+NCT03042416,Fluorodopa-F-18,B6494,Radiopharmaceutical Imaging
+NCT03229200,Ibrutinib,B499,Small Molecule
+NCT03085069,Camrelizumab,B1309,Antibody
+NCT02567422,Berzosertib,B1162,Small Molecule
+NCT02567422,Cisplatin,B49,
+NCT02567422,Computed Tomography,,
+NCT02567422,Laboratory Biomarker Analysis,,
+NCT02567422,Magnetic Resonance Imaging,,
+NCT02567422,Positron Emission Tomography,,
+NCT02567422,Radiation Therapy,,
+NCT03167853,Anti-PD1 Monoclonal Antibody,,
+NCT06390839,Biopsy,B504,Small Molecule
+NCT06390839,Biospecimen Collection,,
+NCT06390839,Computed Tomography,,
+NCT06390839,Magnetic Resonance Imaging,,
+NCT06390839,Palbociclib,,
+NCT03020030,Pegaspargase,B675,Other Protein Therapy
+NCT03020030,Crisantaspase,B723,Small Molecule
+NCT03020030,Cyclophosphamide,B2818,
+NCT03020030,Cytarabine,B2050,
+NCT03020030,Dasatinib,B293,
+NCT03020030,Dexamethasone,B1128,
+NCT03020030,Dexrazoxane,B392,
+NCT03020030,Doxorubicin,B1914,
+NCT03020030,Etoposide,B1463,
+NCT03020030,Hydrocortisone,B1133,
+NCT03020030,leucovorin calcium,B8438,
+NCT03020030,Mercaptopurine,B2978,
+NCT03020030,Methotrexate,B997,
+NCT03020030,Nelarabine,B112,
+NCT03020030,Vincristine,B2083,
+NCT03052127,Belzupacap sarotalocan,B1665,Radiopharmaceutical
+NCT03052127,Laser Activation,,
+NCT02216578,Cabozantinib,B591,Small Molecule
+NCT02782546,Allogeneic Hematopoietic Stem Cell Transplantation,B2846,Small Molecule
+NCT02782546,Tacrolimus,B310,Other Protein Therapy
+NCT02782546,Mycophenolate mofetil,B157,Engineered Protein Therapy
+NCT02782546,Filgrastim,B2462,
+NCT02782546,Donor-derived Cytokine-induced Memory-like Natural Killer Cells,,
+NCT02782546,ALT 801,,
+NCT02782546,Leukapheresis,,
+NCT02935205,Enzalutamide,B25,Small Molecule
+NCT02935205,Indometacin,B4114,
+NCT03141463,Vvax 001,B4012,
+NCT03096184,rivoceranib mesylate,B8835,Small Molecule
+NCT03096184,Gimeracil/oteracil/tegafur,B2855,
+NCT02881554,Computed Tomography,B9546,
+NCT02881554,Single Photon Emission Computed Tomography,,
+NCT02881554,technetium tc-99m sulfur colloid,,
+NCT02970539,Oral Paclitaxel + Encequidar - Hanmi,B2557,Small Molecule
+NCT02970539,Paclitaxel,B1250,Antibody
+NCT02970539,HM 30181A,B3500,
+NCT02970539,Ramucirumab,B449,
+NCT02962063,Durvalumab,B977,Antibody
+NCT02962063,Carboplatin,B274,Small Molecule
+NCT02962063,Paclitaxel,B1250,
+NCT02962063,External Beam Radiation Therapy,B692,
+NCT02962063,Esophagogastrectomy,,
+NCT02962063,Tremelimumab,,
+NCT03027739,Tisagenlecleucel,B971,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT02810990,Bosutinib,B889,Small Molecule
+NCT02873598,FOLFIRINOX,B2079,Small Molecule
+NCT02873598,Gemcitabine,B1250,
+NCT02873598,Paclitaxel,,
+NCT02873598,Stereotactic Body Radiation Therapy,,
+NCT02921919,Talazoparib,B928,Small Molecule
+NCT02940886,Iron Isomaltoside 1000,B104,Small Molecule
+NCT02940886,Iron sucrose,,
+NCT02921893,Dexamethasone,B1128,Small Molecule
+NCT02921893,Ixazomib citrate,B8740,
+NCT02921893,Lenalidomide,B2071,
+NCT02921893,Questionnaire Administration,,
+NCT02942173,CD45RA-depleted Donor T-lymphocytes,,
+NCT02946021,Indocyanine green,B361,Imaging
+NCT02946021,Near-Infrared Fluorescence Imaging,,
+NCT03606863,Total Parenteral Nutrition,,
+NCT02873975,Prexasertib,B1009,Small Molecule
+NCT02829840,Ponatinib,B64,Small Molecule
+NCT02829840,Azacitidine,B322,
+NCT03070548,Talazoparib,B928,Small Molecule
+NCT02903914,Numidargistat,B1243,Small Molecule
+NCT02903914,Pembrolizumab,B936,Antibody
+NCT02880371,ARRY 382,B2345,Small Molecule
+NCT02880371,Pembrolizumab,B936,Antibody
+NCT02768792,Pembrolizumab,B936,Antibody
+NCT02721550,Sodium Glycididazole,,
+NCT02693067,Rose bengal sodium,B2120,Small Molecule
+NCT02886897,PD-1 Inhibitor,B29,Small Molecule
+NCT02886897,Valproic acid,,
+NCT02924753,Cyclophosphamide,B2818,Small Molecule
+NCT02924753,Fludarabine,B346,Cell Therapy
+NCT02924753,CART-19 - Henan Cancer Hospital,B12210,
+NCT02724878,Bevacizumab,B167,Antibody
+NCT02724878,Atezolizumab,B1084,
+NCT02725489,Durvalumab,B977,Antibody
+NCT02808442,Allo 501,B4196,Chimeric Antigen Receptor T-Cell Therapy (CAR-T)
+NCT02661685,Autologous Interferon-producing Killer Dendritic Cells,,
+NCT02775370,rivoceranib mesylate,B8835,
+NCT02787369,Ricolinostat,B835,Small Molecule
+NCT02787369,Ibrutinib,B499,
+NCT02787369,Idelalisib,B802,
+NCT04439123,Capivasertib,B822,Small Molecule
+NCT01821833,Omega 3 fatty acids,B4385,Small Molecule
+NCT01821833,Placebo Control,B1250,
+NCT01821833,Paclitaxel,,
+NCT02780310,Lenvatinib,B261,Small Molecule
+NCT02692248,Ibrutinib,B499,Small Molecule
+NCT02692248,Rituximab,B163,Antibody
+NCT02692248,Gemcitabine,B2079,
+NCT02692248,Oxaliplatin,B1229,
+NCT02692248,Dexamethasone,B1128,
+NCT02697058,Irinotecan Sucrosofate,B493,Small Molecule
+NCT02697058,Fluorouracil,B9431,
+NCT02697058,Levoleucovorin Calcium,,
+NCT02688712,Galunisertib,B833,Small Molecule
+NCT02688712,Capecitabine,B474,
+NCT02688712,Fluorouracil,B493,
+NCT02688712,Total Mesorectal Excision,,
+NCT02712112,imatinib mesylate,B9326,
+NCT02653105,OLFM4 Gene,,
+NCT02680574,Vadadustat,B156,Other Protein Therapy
+NCT02680574,Darbepoetin alfa,,
+NCT03564704,Dexamethasone,B1128,Small Molecule
+NCT03564704,Vincristine,B2083,Other Protein Therapy
+NCT03564704,Cyclophosphamide,B2818,
+NCT03564704,Idarubicin,B41,
+NCT03564704,Pegaspargase,B675,
+NCT03564704,doxorubicin hydrochloride,B9124,
+NCT03564704,Methotrexate,B997,
+NCT03564704,Mercaptopurine,B2978,
+NCT03564704,Etoposide,B1463,
+NCT03564704,Cytarabine,B2050,
+NCT03564704,Bone Marrow Aspiration,B9734,
+NCT03564704,Intrathecal Chemotherapy,,
+NCT03564704,Radiation Therapy,,
+NCT03564704,Next Generation Sequencing,,
+NCT03564704,Allogeneic Hematopoietic Stem Cell Transplantation,,
+NCT03564704,IMWG Flow MRD-negative,,
+NCT03564704,Fluorescence In Situ Hybridization,,
+NCT03564704,Flow Cytometry,,
+NCT03564704,Karyotyping,,
+NCT03564704,Chidamide,,
+NCT03564704,Positron Emission Tomography and Computed Tomography Scan,,
+NCT02460367,Docetaxel,B2814,Small Molecule
+NCT02460367,Tergenpumatucel-L,B701,Cancer Vaccine
+NCT02460367,Indoximod,B1942,
+NCT02621970,Cisplatin,B49,Small Molecule
+NCT02621970,Docetaxel,B2814,
+NCT02621970,Capecitabine,B474,
+NCT02621970,Intensity-Modulated Radiation Therapy,,
+NCT02671955,Onvatilimab,B1381,Antibody
+NCT02523469,ALT 801,B2462,Engineered Protein Therapy
+NCT02523469,Nivolumab,B714,Antibody
+NCT02459067,Autologous gamma delta T cell therapy- TC BioPharm,B4252,Chimeric Antigen Receptor Gamma Delta (Î³Î´) T-Cell Therapy (CAR-Î³Î´T)
+NCT02634827,Decitabine,B113,Small Molecule
+NCT02634827,Laboratory Biomarker Analysis,B1973,
+NCT02634827,Midostaurin,,
+NCT02622932,Catequentinib,B1436,Small Molecule
+NCT02622932,Carbon C 14 Anlotinib Hydrochloride,,
+NCT02384382,Enzalutamide,B25,Small Molecule
+NCT02496741,Metformin,B298,Small Molecule
+NCT02496741,Chloroquine,B2032,
+NCT02549352,Ingenol disoxate,B1166,Small Molecule
+NCT02608216,Fluorothymidine F-18,B3914,Small Molecule
+NCT02608216,Calcium trisodium pentetate,B1026,
+NCT02608216,Ribociclib,B1250,
+NCT02608216,Paclitaxel,,
+NCT02501902,Palbociclib,B504,Small Molecule
+NCT02501902,Nab-paclitaxel,B7744,
+NCT02494713,Degarelix,B1231,Engineered Protein Therapy
+NCT02494713,Doxorubicin,B1914,Small Molecule
+NCT02494713,Ketoconazole,B349,
+NCT02494713,Docetaxel,B2814,
+NCT02494713,Estramustine,B350,
+NCT02514603,Prexasertib,B1009,Small Molecule
+NCT02574533,Armodafinil,B118,Small Molecule
+NCT02574533,Pembrolizumab,B936,Antibody
+NCT02648711,Davamotecan Pegadexamer,B167,Antibody
+NCT02648711,Bevacizumab,,
+NCT02648711,mFOLFOX6,,
+NCT02752204,Vistusertib,B824,Small Molecule
+NCT02752204,Rituximab,B163,Antibody
+NCT02308072,Olaparib,B1818,Small Molecule
+NCT02308072,Cisplatin,B49,
+NCT02308072,Intensity-Modulated Radiation Therapy,,
+NCT03507088,Contrast Enhanced PET-CT Scan,,
+NCT02166658,Cabazitaxel,B185,Small Molecule
+NCT02514382,Bortezomib,B958,Small Molecule
+NCT02514382,Dexamethasone,B1128,Oncolytic Virus
+NCT02514382,Laboratory Biomarker Analysis,B1022,
+NCT02514382,Pelareorep,,
+NCT02526329,Donor Regulatory T-lymphocytes,,
+NCT02526329,Laboratory Biomarker Analysis,,
+NCT02367040,Copanlisib,B954,Small Molecule
+NCT02367040,Placebo Control,B163,Antibody
+NCT02367040,Rituximab,,
+NCT02383966,Cetuximab,B164,Antibody
+NCT02383966,Cisplatin,B49,Small Molecule
+NCT02383966,Carboplatin,B274,
+NCT02383966,Fluorouracil,B493,
+NCT02496208,Biopsy,B8690,Antibody
+NCT02496208,Biospecimen Collection,B480,
+NCT02496208,cabozantinib s-malate,B714,
+NCT02496208,Computed Tomography,,
+NCT02496208,Echocardiography,,
+NCT02496208,Ipilimumab,,
+NCT02496208,Magnetic Resonance Imaging,,
+NCT02496208,Nivolumab,,
+NCT02420223,Propranolol,B872,Small Molecule
+NCT02436408,Vismodegib,B1643,Small Molecule
+NCT02497378,Daratumumab,B415,Antibody
+NCT02497378,Bortezomib,B958,Small Molecule
+NCT02497378,Dexamethasone,B1128,
+NCT01591356,EphA2-targeting DOPC-encapsulated siRNA,,
+NCT01591356,Laboratory Biomarker Analysis,,
+NCT02482311,Adavosertib,B532,Small Molecule
+NCT02438358,Pegulicianine acetate,B1499,Imaging
+NCT02438358,LUM Imaging Device,,
+NCT02489903,Nibrozetone,B2298,Small Molecule
+NCT02489903,Cisplatin,B49,
+NCT02489903,Etoposide,B1463,
+NCT02489903,Carboplatin,B274,
+NCT02489903,Irinotecan,B1679,
+NCT02489903,Vinorelbine,B1929,
+NCT02489903,Pegylated liposomal doxorubicin,B2819,
+NCT02489903,Gemcitabine,B2079,
+NCT02489903,Taxanes,B3069,
+NCT02489903,Paclitaxel,B1250,
+NCT02489903,Nab-paclitaxel,B7744,
+NCT02489903,Pemetrexed,B814,
+NCT02207309,Pazopanib,B1649,Small Molecule
+NCT02207309,Placebo Control,,
+NCT03757754,HPPH,B1701,Small Molecule
+NCT03757754,Light Dosimetry,B3484,Imaging
+NCT03757754,CLR 1404 I-124,,
+NCT02394795,Oxaliplatin,B1229,Small Molecule
+NCT02394795,Levoleucovorin Calcium,B9431,Antibody
+NCT02394795,Fluorouracil,B493,
+NCT02394795,Panitumumab,B194,
+NCT02394795,Bevacizumab,B167,
+NCT02396134,CMVpp65-A*0201 Peptide Vaccine,,
+NCT02396134,Placebo Control,,
+NCT02396134,Laboratory Biomarker Analysis,,
+NCT04440956,64Cu-SARTATE,B2812,Radiopharmaceutical Imaging
+NCT02292550,Ribociclib,B1026,Small Molecule
+NCT02292550,Ceritinib,B850,
+NCT02314169,Biospecimen Collection,B480,Antibody
+NCT02314169,Computed Tomography,B714,
+NCT02314169,Ipilimumab,,
+NCT02314169,Magnetic Resonance Imaging,,
+NCT02314169,Nivolumab,,
+NCT02291055,Axalimogene filolisbac,B3449,Oncolytic Bacteria
+NCT02291055,Durvalumab,B977,Antibody
+NCT02353741,Erlotinib,B1928,Small Molecule
+NCT02353741,Thoracic Radiation Therapy,,
+NCT02530411,Fulvestrant,B276,Small Molecule
+NCT02530411,Vandetanib,B854,
+NCT02866370,Nintedanib,B1705,Small Molecule
+NCT02866370,Paclitaxel,B1250,
+NCT02866370,Carboplatin,B274,
+NCT02866370,Pegylated liposomal doxorubicin,B2819,
+NCT02866370,Topotecan,B2067,
+NCT02866370,Doxorubicin,B1914,
+NCT02437227,BAL 3833,B6689,Small Molecule
+NCT02322281,Rociletinib,B1040,Small Molecule
+NCT02322281,Pemetrexed,B814,
+NCT02322281,Gemcitabine,B2079,
+NCT02322281,Paclitaxel,B1250,
+NCT02322281,Docetaxel,B2814,
+NCT02345408,CCR2 Antagonist CCX872-B,,
+NCT02517918,Sirolimus,B1227,Small Molecule
+NCT02517918,Cyclophosphamide,B2818,
+NCT02517918,Methotrexate,B997,
+NCT02517918,Zoledronic acid,B2822,
+NCT02616601,Fluorouracil,B493,Small Molecule
+NCT02616601,Vehicle Control,,
+NCT03862170,Ciprofloxacin,B2048,Small Molecule
+NCT03862170,Cefazolin,,
+NCT02276560,Cisplatin,B49,Small Molecule
+NCT02276560,Nab-paclitaxel,B7744,
+NCT02276560,Surgical Procedure,B814,
+NCT02276560,Pemetrexed,B2079,
+NCT02276560,Gemcitabine,,
+NCT02314052,DCR MYC,B4865,Small Interfering RNA (siRNA)
+NCT02254954,Macitentan,B574,Small Molecule
+NCT02254954,Temozolomide,B2056,
+NCT02254954,Radiation Therapy,,
+NCT02391038,Indusatumab vedotin,B1395,Antibody Drug Conjugate (ADC)
+NCT02298387,Navicixizumab,B1180,Antibody
+NCT02306278,Gabapentin,B2098,
+NCT02306278,B Vitamin,,
+NCT02285179,Taselisib,B846,Small Molecule
+NCT02285179,Tamoxifen,B2062,
+NCT03012945,Ropivacaine,B20,Small Molecule
+NCT03012945,Sufentanil,B1995,
+NCT03012945,General Anesthesia Procedure,B1822,
+NCT03012945,Propofol,B100,
+NCT03012945,Sevoflurane,B2007,
+NCT03012945,Morphine,,
+NCT02212197,leuprolide acetate,B9379,
+NCT02274337,Abivertinib,B1351,Small Molecule
+NCT02217709,phenelzine sulfate,B8274,
+NCT02217709,Laboratory Biomarker Analysis,,
+NCT02217709,Questionnaire Administration,,
+NCT02231723,Napabucasin,B1984,Small Molecule
+NCT02231723,Nab-paclitaxel,B7744,
+NCT02231723,Gemcitabine,B2079,
+NCT02231723,Oxaliplatin,B1229,
+NCT02231723,Folinic acid,B226,
+NCT02231723,Irinotecan,B1679,
+NCT02231723,Fluorouracil,B493,
+NCT02231723,Irinotecan Sucrosofate,,
+NCT02361112,Pyrotinib,B1071,Small Molecule
+NCT02361112,Capecitabine,B474,
+NCT02029417,Cytarabine,B2050,Small Molecule
+NCT02029417,Omacetaxine mepesuccinate,B1561,
+NCT02029417,Decitabine,B113,
+NCT02029417,Laboratory Biomarker Analysis,,
+NCT02115035,Vemurafenib,B216,Small Molecule
+NCT02128191,Ibuprofen,B1816,Small Molecule
+NCT02128191,Sodium chloride,B93,
+NCT02194426,MP 0250,B2530,Engineered Protein Therapy
+NCT01880359,Cisplatin,B49,Small Molecule
+NCT01880359,Radiation Therapy,B1448,
+NCT01880359,Placebo Control,,
+NCT01880359,Nimorazole,,
+NCT02195869,Ibrutinib,B499,Small Molecule
+NCT02101684,Orteronel,B519,Small Molecule
+NCT02119468,Ixazomib citrate,B8740,Small Molecule
+NCT02119468,Dexamethasone,B1128,
+NCT02119468,Pomalidomide,B1446,
+NCT02176746,Cancer vaccine,B2933,
+NCT02252146,Bazlitoran,B1379,Antisense Oligonucleotide (ASO)
+NCT02059239,Bendamustine,B1689,Small Molecule
+NCT02059239,Carmustine,B1806,Antibody
+NCT02059239,Etoposide,B1463,
+NCT02059239,Melphalan,B2073,
+NCT02059239,Cytarabine,B2050,
+NCT02059239,Alemtuzumab,B169,
+NCT02059239,Autologous Hematopoietic Stem Cell Transplantation,B163,
+NCT02059239,Allogeneic Hematopoietic Stem Cell Transplantation,,
+NCT02059239,Rituximab,,
+NCT01802814,Epratuzumab,B666,Antibody
+NCT01943188,Stereotactic Body Radiation Therapy,B2818,Small Molecule
+NCT01943188,Cyclophosphamide,,
+NCT01943188,Therapeutic Autologous Lymphocytes,,
+NCT01943188,Laboratory Biomarker Analysis,,
+NCT02069093,Dexamethasone,B1128,Small Molecule
+NCT02069093,Everolimus,B511,
+NCT02069093,Exemestane,B86,
+NCT02137785,Aminolevulinic acid,B1965,
+NCT02137785,aminolevulinic acid hydrochloride,B9175,
+NCT02137785,Blue Light Photodynamic Therapy Illuminator,,
+NCT02111577,Docetaxel,B2814,Small Molecule
+NCT02111577,Prednisone,B1979,Cancer Vaccine
+NCT02111577,Stapuldencel-T,B2306,
+NCT02111577,Placebo Control,,
+NCT02038010,Alpelisib,B848,Small Molecule
+NCT02038010,Trastuzumab emtansine,B460,Antibody Drug Conjugate (ADC)
+NCT02038010,Laboratory Biomarker Analysis,,
+NCT02071537,Chloroquine,B2032,Small Molecule
+NCT02071537,Carboplatin,B274,
+NCT02071537,Gemcitabine,B2079,
+NCT02058381,Alpelisib,B848,Small Molecule
+NCT02058381,Buparlisib,B540,
+NCT05008237,Docetaxel,B2814,Small Molecule
+NCT05008237,Cisplatin,B49,
+NCT01991873,Panitumumab,B194,Antibody
+NCT02065869,Rivogenlecleucel,B1178,T-Cell Replacement Therapy
+NCT02065869,Rimiducid,B870,Small Molecule
+NCT02146118,Erlotinib,B1928,Small Molecule
+NCT02146118,Phosphatidylcholine-Bound Silybin,,
+NCT02117167,Vistusertib,B824,Small Molecule
+NCT02117167,ABSK 091,B2283,Antibody
+NCT02117167,Capivasertib,B822,
+NCT02117167,Sapitinib,B852,
+NCT02117167,Selumetinib,B360,
+NCT02117167,Vandetanib,B854,
+NCT02117167,Pemetrexed,B814,
+NCT02117167,Durvalumab,B977,
+NCT02117167,Savolitinib,B988,
+NCT02117167,Olaparib,B1818,
+NCT02697552,Tucidinostat,B1065,Small Molecule
+NCT02159365,Elotuzumab,B418,Antibody
+NCT02159365,Lenalidomide,B2071,Small Molecule
+NCT02159365,Dexamethasone,B1128,
+NCT01895842,Ruxolitinib,B481,Small Molecule
+NCT02041429,Ruxolitinib,B481,Small Molecule
+NCT02041429,Paclitaxel,B1250,
+NCT02076230,[14C] TH-302,B11493,Radiopharmaceutical Imaging
+NCT02076230,Evofosfamide,B864,Small Molecule
+NCT02089178,Propofol,B1822,Small Molecule
+NCT02089178,Remifentanil,B2,
+NCT02089178,Sevoflurane,B100,
+NCT02089178,General Anesthesia Procedure,,
+NCT03977103,Radiation Therapy,B2019,Small Molecule
+NCT03977103,Carvedilol,B9375,
+NCT03977103,glucosamine sulfate potassium chloride,,
+NCT03977103,Allogeneic Hematopoietic Stem Cell Transplantation,,
+NCT02027090,Icotinib,B553,Small Molecule
+NCT02029937,Proflavine Hemisulfate,,
+NCT02029937,High-Resolution Microendoscopy,,
+NCT01397799,Tirbanibulin,B1943,Small Molecule
+NCT01588951,Cytarabine,B2050,Small Molecule
+NCT01588951,Allogeneic Stem Cell Transplantation,,
+NCT01659502,TL 118,B4686,Small Molecule
+NCT01928030,Recombinant Human Hyaluronidase,,
+NCT01987102,Folinic acid,B226,Small Molecule
+NCT01987102,Folitixorin,B68,
+NCT01987102,High-Dose Methotrexate Regimen,,
+NCT02001272,Paclitaxel,B1250,Small Molecule
+NCT02001272,Carboplatin,B274,
+NCT01969695,Venetoclax,B927,Small Molecule
+NCT01974349,Selumetinib,B360,Small Molecule
+NCT01809171,Colecalciferol,B2111,
+NCT01809171,Placebo Control,,
+NCT01866449,Cabazitaxel,B185,Small Molecule
+NCT01976195,Dexamethasone,B1128,Small Molecule
+NCT01976195,Thalidomide,B1641,
+NCT01989845,Rivaroxaban,B535,Small Molecule
+NCT01848132,Bortezomib,B958,Small Molecule
+NCT01848132,Rituximab,B163,Antibody
+NCT01848132,Cyclophosphamide,B2818,
+NCT01848132,Doxorubicin,B1914,
+NCT01848132,Prednisone,B1979,
+NCT01848132,Vincristine,B2083,
+NCT01864772,Carboplatin,B274,Small Molecule
+NCT01864772,Fluorouracil,B493,Antibody
+NCT01864772,Cetuximab,B164,
+NCT01820325,Buparlisib,B540,Small Molecule
+NCT01820325,Carboplatin,B274,
+NCT01820325,Paclitaxel,B1250,
+NCT02083692,Metformin,B298,Small Molecule
+NCT01816594,Buparlisib,B540,Small Molecule
+NCT01816594,Trastuzumab,B168,Antibody
+NCT01816594,Paclitaxel,B1250,
+NCT01816594,Placebo,,
+NCT01932580,Fluorouracil,B493,Small Molecule
+NCT01932580,Oxaliplatin,B1229,
+NCT01932580,Docetaxel,B2814,
+NCT01795430,Etoposide,B1463,Small Molecule
+NCT01795430,Ifosfamide,B8,
+NCT01795430,Intensity-Modulated Radiation Therapy,B9293,
+NCT01795430,topotecan hydrochloride,B2060,
+NCT01795430,Busulfan,B2073,
+NCT01795430,Melphalan,,
+NCT01795430,Autologous Hematopoietic Stem Cell Transplantation,,
+NCT01795430,Peripheral Blood Stem Cell Transplantation,,
+NCT01795430,Autologous Bone Marrow Transplantation,,
+NCT01849380,Gimeracil/oteracil/tegafur,B2855,Small Molecule
+NCT01849380,Fluorouracil,B493,
+NCT01481233,Colchicine,B19,
+NCT01849250,Docosahexaenoic acid,B5914,Small Molecule
+NCT01849250,Placebo Control,,
+NCT01867866,Tipiracil/trifluridine,B2936,Small Molecule
+NCT01867866,Trifluridine,B43,
+NCT01846416,Atezolizumab,B1084,Antibody
+NCT04635852,Fentanyl,B1961,Small Molecule
+NCT04635852,Morphine,B2007,
+NCT01630564,Aldesleukin,B136,Other Protein Therapy
+NCT01630564,Umbilical Cord Blood Stem Cell,,
+NCT01630564,Ex Vivo-Expanded Cord Blood Progenitor Cell Infusion,,
+NCT01630564,Umbilical Cord Blood-Derived Lymphocyte Therapy,,
+NCT01805037,Brentuximab vedotin,B407,Antibody Drug Conjugate (ADC)
+NCT01805037,Rituximab,B163,Antibody
+NCT01805037,Laboratory Biomarker Analysis,,
+NCT01806675,Positron Emission Tomography and Computed Tomography Scan,,
+NCT01806675,2-Fluoropropionyl-labeled Pegylated Dimeric RGD Peptide,,
+NCT01783522,Glutamine,B2094,
+NCT01783522,Placebo Control,,
+NCT01790737,Cyclophosphamide,B2818,Small Molecule
+NCT01790737,Filgrastim,B157,Other Protein Therapy
+NCT01859819,Rituximab,B163,Antibody
+NCT01859819,Cytarabine,B2050,Small Molecule
+NCT01738451,Dabrafenib,B542,Small Molecule
+NCT01738451,Placebo Control,,
+NCT01740271,Epirubicin,B1236,Small Molecule
+NCT01759810,Dendritic Cell Vaccine,B3554,
+NCT01759810,Therapeutic Allogeneic Hematopoietic Stem Cells,,
+NCT01759810,Cytotoxic T lymphocytes,,
+NCT01759810,Therapeutic Autologous Hematopoietic Stem Cells,,
+NCT01729338,Bortezomib,B958,Small Molecule
+NCT01729338,Cyclophosphamide,B2818,
+NCT01729338,Lenalidomide,B2071,
+NCT01763606,enoxaparin,B8353,Small Molecule
+NCT01763606,Aspirin,B856,
+NCT01659021,Idelalisib,B802,Small Molecule
+NCT01659021,Ofatumumab,B201,Antibody
+NCT01764880,Roneparstat,B2799,Small Molecule
+NCT02724267,Iodine I131 Derlotuximab biotin,B1012,Radiopharmaceutical Imaging
+NCT01680965,Ofatumumab,B201,Antibody
+NCT01585350,MELITAC 12.1 Peptide Vaccine,B1603,Vaccine Adjuvant
+NCT01585350,Incomplete Freund's adjuvant,B3068,Small Molecule
+NCT01585350,Poly ICLC,,
+NCT01671774,Zolbetuximab,B755,Antibody
+NCT01671774,Zoledronic acid,B2822,Small Molecule
+NCT01671774,Interleukin-2,B2881,
+NCT01633060,Fulvestrant,B276,Small Molecule
+NCT01633060,Buparlisib,B540,
+NCT01633060,Placebo,,
+NCT01617226,Azacitidine,B322,Small Molecule
+NCT01617226,Vorinostat,B2107,
+NCT01746992,Cyclophosphamide,B2818,Small Molecule
+NCT01746992,Vincristine,B2083,
+NCT01746992,Doxorubicin,B1914,
+NCT01746992,Prednisone,B1979,
+NCT01746992,Ifosfamide,B8,
+NCT01746992,Pirarubicin,B829,
+NCT01746992,Etoposide phosphate,B98,
+NCT01746992,Methotrexate,B997,
+NCT01728623,Lenvatinib,B261,Small Molecule
+NCT01663415,Enzalutamide,B25,Small Molecule
+NCT01634880,Panitumumab,B194,Antibody
+NCT01634880,Adjuvant Radiotherapy,,
+NCT01929980,Bortezomib,B958,Small Molecule
+NCT01611766,Cytoreductive Surgery,,
+NCT01607580,Methylprednisolone,B1988,Small Molecule
+NCT01693445,Oxaliplatin,B1229,Small Molecule
+NCT01693445,Irinotecan,B1679,
+NCT01693445,Gimeracil/oteracil/tegafur,B2855,
+NCT01531387,Hydroxycarbamide,B3055,Small Molecule
+NCT01583816,Resiquimod,B1115,Small Molecule
+NCT01583816,Placebo Control,,
+NCT01596647,Caffeine,B44,Small Molecule
+NCT01596647,Diclofenac,B286,
+NCT01596647,Omeprazole,B328,
+NCT01596647,Midazolam,B1992,
+NCT01596647,dovitinib lactate,B9088,
+NCT01570868,Ponatinib,B64,Small Molecule
+NCT01655719,Pioglitazone,B1960,Small Molecule
+NCT01572662,fludarabine phosphate,B8555,Small Molecule
+NCT01572662,Busulfan,B2060,Other Protein Therapy
+NCT01572662,Hematopoietic Cell Transplantation,B2846,
+NCT01572662,Tacrolimus,B997,
+NCT01572662,Methotrexate,B157,
+NCT01572662,Filgrastim,,
+NCT01334502,Rituximab,B163,Antibody
+NCT01334502,Cyclophosphamide,B2818,Small Molecule
+NCT01334502,doxorubicin hydrochloride,B9124,
+NCT01334502,Everolimus,B511,
+NCT01334502,Prednisone,B1979,
+NCT01334502,vincristine sulfate,B9307,
+NCT01516996,Docetaxel,B2814,Small Molecule
+NCT01516996,Cisplatin,B49,Antibody
+NCT01516996,Intensity-Modulated Radiation Therapy,B662,
+NCT01516996,Nimotuzumab,,
+NCT01554254,Angiotensin-1-7,B4147,Small Molecule
+NCT01886066,Indocyanine green,B361,Imaging
+NCT01876043,Plitidepsin,B1472,Small Molecule
+NCT01527136,Entolimod,B702,
+NCT01527136,Laboratory Biomarker Analysis,,
+NCT01542437,Afatinib,B69,Small Molecule
+NCT01620736,Raltegravir,B859,Small Molecule
+NCT03364439,Radiation Therapy,,
+NCT01428492,Afuresertib,B807,Small Molecule
+NCT01428492,Bortezomib,B958,
+NCT01428492,Dexamethasone,B1128,
+NCT01469572,Pasireotide,B2794,Engineered Protein Therapy
+NCT01469572,Transarterial Radioembolization,B511,Small Molecule
+NCT01469572,Everolimus,,
+NCT01481129,MK 2206,B2113,Small Molecule
+NCT01481129,Laboratory Biomarker Analysis,,
+NCT01510756,Sorafenib,B270,Small Molecule
+NCT01468389,Capecitabine,B474,Small Molecule
+NCT01339442,Buparlisib,B540,Small Molecule
+NCT01339442,Fulvestrant,B276,
+NCT01339442,Biopsy,,
+NCT03117335,Placebo,B1929,Small Molecule
+NCT03117335,Vinorelbine,B49,
+NCT03117335,Cisplatin,,
+NCT03117335,Recombinant Human Endostatin,,
+NCT01460979,Temsirolimus,B114,Small Molecule
+NCT01431664,AT9283,B2665,Small Molecule
+NCT01431664,Laboratory Biomarker Analysis,,
+NCT01394120,FOLFIRINOX,B474,Small Molecule
+NCT01394120,FOLFOX,B2079,
+NCT01394120,FOLFIRI,B1928,
+NCT01394120,Capecitabine,,
+NCT01394120,Gemcitabine,,
+NCT01394120,Erlotinib,,
+NCT01394120,GEM-CAP,,
+NCT01394120,Erlotinib/Gemcitabine,,
+NCT01429051,Fentanyl,B1961,Small Molecule
+NCT01429051,Placebo Control,,
+NCT02043756,Liposomal Mitoxantrone Hydrochloride,B1952,Small Molecule
+NCT02043756,Mitoxantrone,,
+NCT00816959,Hyaluronidase/rituximab,B4253,Antibody
+NCT00816959,ABVD,,
+NCT01232296,Dovitinib,B1819,Small Molecule
+NCT01232296,Sorafenib,B270,
+NCT01384253,212 Pb TCMC trastuzumab,B5230,Antibody Radiopharmaceutical
+NCT01384253,Trastuzumab,B168,Antibody
+NCT01362374,Fluorouracil,B493,Small Molecule
+NCT01362374,Docetaxel,B2814,
+NCT01362374,Enzalutamide,B25,
+NCT01362374,RG7440,B795,
+NCT01362374,Folinic acid,B226,
+NCT01362374,Oxaliplatin,B1229,
+NCT01362374,Paclitaxel,B1250,
+NCT01430013, Endostar,B7015,Small Molecule
+NCT01430013,Cyclophosphamide,B2818,
+NCT01430013,Pirarubicin,B829,
+NCT01430013,Vincristine,B2083,
+NCT01430013,Teniposide,B1473,
+NCT01430013,Prednisone,B1979,
+NCT01328496,Fludarabine,B346,Small Molecule
+NCT01328496,Cyclophosphamide,B2818,Other Protein Therapy
+NCT01328496,Cyclosporin,B2845,
+NCT01328496,Mycophenolate mofetil,B310,
+NCT01328496,Filgrastim,B157,
+NCT01328496,Total-Body Irradiation,,
+NCT01328496,Umbilical Cord Blood Transplantation,,
+NCT01382706,Docetaxel,B2814,Small Molecule
+NCT01382706,lapatinib ditosylate,B9143,
+NCT01382706,Immunohistochemistry Staining Method,,
+NCT01382706,Fluorescence In Situ Hybridization,,
+NCT01382706,Laboratory Biomarker Analysis,,
+NCT01639625,CIGB 300,B5098,Engineered Protein Therapy
+NCT01074177,Afatinib,B69,Small Molecule
+NCT01191697,Bevacizumab,B167,Antibody
+NCT01191697,Trastuzumab,B168,Small Molecule
+NCT01191697,Oxaliplatin,B1229,
+NCT01191697,Capecitabine,B474,
+NCT01320020,Catumaxomab,B681,Antibody
+NCT01409499,Sorafenib,B270,Small Molecule
+NCT01409499,Hepatectomy,,
+NCT01409499,Transarterial Chemoembolization,,
+NCT01558947,Epirubicin,B1236,Small Molecule
+NCT01558947,Capecitabine,B474,
+NCT01558947,Cisplatin,B49,
+NCT01156142,Doxepin Hydrochloride,,
+NCT01156142,Placebo Control,,
+NCT01251172,Autologous Hematopoietic Stem Cell Transplantation,B2428,Small Molecule
+NCT01251172,RG 4733,B2073,
+NCT01251172,Stem Cell Mobilization Therapy,,
+NCT01251172,In Vitro-Treated Peripheral Blood Stem Cell Transplantation,,
+NCT01251172,Laboratory Biomarker Analysis,,
+NCT01251172,Melphalan,,
+NCT01260506,Ofranergene obadenovec,B1099,Gene Therapy
+NCT01260506,Bevacizumab,B167,Antibody
+NCT01308645,Epinephrine,B2001,Small Molecule
+NCT05167370,Amifostine,B3,Small Molecule
+NCT05167370,Melphalan,B2073,
+NCT05167370,Thiotepa,B1998,
+NCT01238770,Pazopanib,B1649,Small Molecule
+NCT01238770,Cyclophosphamide,B2818,
+NCT01242449,Trastuzumab,B168,Antibody
+NCT01242449,Vinorelbine,B1929,Small Molecule
+NCT01222754,Lenalidomide,B2071,Small Molecule
+NCT01222754,Radiation Therapy,B506,
+NCT01222754,Theophylline,,
+NCT01217437,Bevacizumab,B167,Antibody
+NCT01217437,irinotecan hydrochloride,B9055,Small Molecule
+NCT01217437,Temozolomide,B2056,
+NCT01195376,Dactolisib,B500,Small Molecule
+NCT01240577,Ropidoxuridine,B562,Small Molecule
+NCT01226407,Ivaltinostat,B2421,Small Molecule
+NCT01271920,Luminespib,B858,Small Molecule
+NCT01271920,Trastuzumab,B168,Antibody
+NCT01370876,Oxaliplatin,B1229,Small Molecule
+NCT01370876,Fluorouracil,B493,
+NCT02225652,Fluorouracil,B493,Small Molecule
+NCT02225652,Epirubicin,B1236,Other Protein Therapy
+NCT02225652,Cyclophosphamide,B2818,
+NCT02225652,Filgrastim,B157,
+NCT02225652,Paclitaxel,B1250,
+NCT02817555,Epoetin alfa,B155,Other Protein Therapy
+NCT02817555,Sodium Ferric Gluconate Complex,B156,
+NCT02817555,Darbepoetin alfa,,
+NCT01270724,Gemcitabine,B2079,Small Molecule
+NCT01270724,Paclitaxel,B1250,
+NCT01270724,Oxaliplatin,B1229,
+NCT01270724,corticotropin-releasing hormone,B8703,
+NCT01718379,Lenalidomide,B2071,Small Molecule
+NCT01718379,Epoetin beta,B731,Other Protein Therapy
+NCT00829413,Sulfur hexafluoride,B483,Small Molecule
+NCT01091454,Brostallicin,B78,Small Molecule
+NCT01091454,Cisplatin,B49,
+NCT01138163,Docetaxel,B2814,Small Molecule
+NCT01138163,Bavituximab,B404,Antibody
+NCT01138163,Placebo Control,,
+NCT01146574,Sotatercept,B455,Engineered Protein Therapy
+NCT01146574,Placebo Control,,
+NCT01159028,Prexigebersen,B1177,DNA Oligonucleotide Therapy
+NCT01159028,Low-dose Cytarabine Regimen,,
+NCT01208194,Lefitolimod,B1322,Gene Therapy
+NCT01208194,Placebo Control,,
+NCT01323933,Simtuzumab,B767,Antibody
+NCT01369121,Corticorelin,B648,Other Protein Therapy
+NCT01094860,Nelarabine,B112,Small Molecule
+NCT01209208,Budesonide,B283,Small Molecule
+NCT01209208,Mesalazine,B5657,
+NCT01209208,Placebo Control,,
+NCT01110785,Panitumumab,B194,Antibody
+NCT01110785,Simvastatin,B17,Small Molecule
+NCT01110785,Laboratory Biomarker Analysis,,
+NCT01077453,Letrozole,B302,Small Molecule
+NCT01077453,Laboratory Biomarker Analysis,,
+NCT01118975,Vorinostat,B2107,Small Molecule
+NCT01118975,Lapatinib,B1930,
+NCT01042522,bleomycin sulfate,B8952,Small Molecule
+NCT01042522,Carboplatin,B274,
+NCT01042522,Cisplatin,B49,
+NCT01042522,Etoposide phosphate,B98,
+NCT01042522,Laboratory Biomarker Analysis,B1250,
+NCT01042522,Paclitaxel,,
+NCT01216436,Autologous OFA-iLRP RNA-Transfected Dendritic Cell Vaccine,,
+NCT01246427,Homeopathy Therapy,,
+NCT01246427,Placebo Control,,
+NCT01024920,Nintedanib,B1705,Small Molecule
+NCT01024920,Sunitinib,B1915,
+NCT01059552,Vorinostat,B2107,Small Molecule
+NCT01183494,Bevacizumab,B167,Antibody
+NCT01183494,Irinotecan,B1679,Small Molecule
+NCT01183494,Fluorouracil/folinic-acid,B4749,
+NCT01013740,Vinorelbine,B1929,Small Molecule
+NCT01013740,Lapatinib,B1930,
+NCT01013740,Capecitabine,B474,
+NCT01019382,Gemcitabine,B2079,Small Molecule
+NCT01019382,Fish oil,B1120,
+NCT00788697,Sulfur hexafluoride,B483,Small Molecule
+NCT00788697,Contrast-Enhanced Ultrasound,,
+NCT00788697,Unenhanced ultrasound,,
+NCT00982436,Docetaxel,B2814,Small Molecule
+NCT00982436,Cisplatin,B49,
+NCT00982436,Radiation Therapy,B274,
+NCT00982436,Carboplatin,,
+NCT01160484,Dexamethasone,B1128,Small Molecule
+NCT01160484,Bortezomib,B958,
+NCT01160484,Pegylated Liposomal Doxorubicin Hydrochloride,B2071,
+NCT01160484,Lenalidomide,,
+NCT00952289,Ruxolitinib,B481,Small Molecule
+NCT00952289,Placebo Control,,
+NCT00838513,Eculizumab,B195,Antibody
+NCT00927589,Carboplatin,B274,Small Molecule
+NCT00927589,Docetaxel,B2814,Antibody
+NCT00927589,Trastuzumab,B168,
+NCT00933374,Paclitaxel,B1250,Small Molecule
+NCT00933374,Everolimus,B511,
+NCT00961896,Drug Vehicle,B593,Small Molecule
+NCT00961896,Sonidegib,,
+NCT00962507,Everolimus,B511,Small Molecule
+NCT00962507,Panobinostat,B1683,
+NCT00962507,Laboratory Biomarker Analysis,,
+NCT05278728,Nimotuzumab,B662,Antibody
+NCT05278728,Irinotecan,B1679,Small Molecule
+NCT00918723,fludarabine phosphate,B8555,Small Molecule
+NCT00918723,Cyclophosphamide,B2818,Antibody
+NCT00918723,Rituximab,B163,
+NCT00918723,Vorinostat,B2107,
+NCT00940784,Clopidogrel,B473,Small Molecule
+NCT00940784,Aspirin,B856,
+NCT00940784,Hydroxycarbamide,B3055,
+NCT00940784,Placebo Control,,
+NCT01528501,Panobinostat,B1683,Small Molecule
+NCT00807170,Vandetanib,B854,Small Molecule
+NCT00807170,Whole-Brain Radiotherapy,,
+NCT00911326,Tc 99m tilmanocept,B2197,Imaging
+NCT01449344,Rituximab,B163,Antibody
+NCT01449344,Cytarabine,B2050,Small Molecule
+NCT01449344,Dexamethasone,B1128,
+NCT01449344,Bortezomib,B958,
+NCT00833040,Sufentanil,B1995,Small Molecule
+NCT00833040,Placebo Control,,
+NCT00868478,Milatuzumab,B437,Antibody
+NCT01729663,Allogeneic Irradiated Melanoma Cell Vaccine CSF470,B722,Live biotherapeutics
+NCT01729663,BCG vaccine,B734,Other Protein Therapy
+NCT01729663,Molgramostim,B5612,
+NCT01729663,Interferon-alpha-2,,
+NCT00858429,Capecitabine,B474,Small Molecule
+NCT00858429,Yttrium Y 90 Glass Microspheres,,
+NCT00723398,Omega-3-acid ethyl esters,B101,Small Molecule
+NCT00723398,Raloxifene,B2055,
+NCT00866177,Laboratory Biomarker Analysis,B360,Small Molecule
+NCT00866177,Selumetinib,,
+NCT00867061,Rigosertib Sodium,,
+NCT00931450,Exemestane,B86,Small Molecule
+NCT00931450,sunitinib malate,B9127,
+NCT00931450,Placebo Control,,
+NCT01775423,Napabucasin,B1984,Small Molecule
+NCT00821886,Ixabepilone,B186,Small Molecule
+NCT00821886,Trastuzumab,B168,Antibody
+NCT00821886,Carboplatin,B274,
+NCT00832819,Lenvatinib,B261,Small Molecule
+NCT00832819,Paclitaxel,B1250,
+NCT00832819,Carboplatin,B274,
+NCT00846508,Cisplatin,B49,Small Molecule
+NCT01227408,Doxorubicin,B1914,Small Molecule
+NCT01227408,Paclitaxel poliglumex,B689,
+NCT01227408,Capecitabine,B474,
+NCT01227408,Cyclophosphamide,B2818,
+NCT01227408,Methotrexate,B997,
+NCT00923247,Bortezomib,B958,Small Molecule
+NCT00923247,Vandetanib,B854,
+NCT00841555,Temozolomide,B2056,Small Molecule
+NCT00841555,Radiation Therapy,,
+NCT00841555,Hypofractionated Radiation Therapy,,
+NCT00841555,Intensity-Modulated Radiation Therapy,,
+NCT00850785,Docetaxel,B2814,Small Molecule
+NCT00850785,Granulocyte macrophage colony stimulating factor,B2912,Cancer Vaccine
+NCT00850785,DPV 001,B4310,
+NCT00807872,124I-labeled monoclonal antibody Mu 11-1F4,B11441,Antibody
+NCT00828841,Cetuximab,B164,Antibody
+NCT00828841,Paclitaxel,B1250,Small Molecule
+NCT00828841,Carboplatin,B274,
+NCT00828841,Gemcitabine,B2079,
+NCT00828841,Cisplatin,B49,
+NCT00832520,Mirtazapine,B1991,Small Molecule
+NCT00906750,Trivalent Live-Attenuated Influenza Vaccine,B4643,
+NCT00906750,Influenza vaccine,,
+NCT00729833,Figitumumab,B424,Antibody
+NCT00729833,Sunitinib,B1915,Small Molecule
+NCT00860600,PG 2,B4176,Small Molecule
+NCT00882973,Paclitaxel,B1250,Small Molecule
+NCT01198392,Gimeracil/oteracil/tegafur,B2855,Small Molecule
+NCT01198392,Cisplatin,B49,
+NCT01198392,Fluorouracil,B493,
+NCT00750841,Cediranib,B1693,Small Molecule
+NCT00750841,Rifampicin,B3413,
+NCT00733850,Kanglaite,B4083,Herbal/Traditional Chinese Medicine
+NCT00733850,Gemcitabine,B2079,Small Molecule
+NCT00764517,Cladribine,B365,Small Molecule
+NCT00764517,Laboratory Biomarker Analysis,B163,Antibody
+NCT00764517,Rituximab,B2107,
+NCT00764517,Vorinostat,,
+NCT00786812,Nilotinib,B861,Small Molecule
+NCT00669565,Bavituximab,B404,Antibody
+NCT00669565,Carboplatin,B274,Small Molecule
+NCT00669565,Paclitaxel,B1250,
+NCT00738764,Enavatuzumab,B419,Antibody
+NCT00906360,sunitinib malate,B9127,Antibody
+NCT00906360,3-Dimensional Conformal Radiation Therapy,B164,
+NCT00906360,Cetuximab,,
+NCT00722293,Doxorubicin,B1914,Small Molecule
+NCT00722293,Pazopanib,B1649,
+NCT00722293,Epirubicin,B1236,
+NCT00642967,Methoxy Polyethylene Glycol-Epoetin beta,,
+NCT00684996,Etaracizumab,B1826,Antibody
+NCT00684996,Bevacizumab,B167,
+NCT00691054,Nab-paclitaxel,B7744,Small Molecule
+NCT00698009,Fludarabine,B346,Small Molecule
+NCT00698009,Cyclophosphamide,B2818,
+NCT00698009,Natural killer cell therapy,B3147,
+NCT00698009,Mesna,B2825,
+NCT00698009,Interleukin-2,B2881,
+NCT00702494,THR 317,B2229,Antibody
+NCT00715793,Decitabine,B113,Small Molecule
+NCT00715793,Temozolomide,B2056,
+NCT00715793,Biopsy,,
+NCT01922492,Autologous Islet Cell Transplantation,B298,Small Molecule
+NCT01922492,Metformin,B297,
+NCT01922492,Vildagliptin,,
+NCT00666081,GSK 690693,B2664,Small Molecule
+NCT00677144,Oxaliplatin,B1229,Small Molecule
+NCT00677144,Gimeracil/oteracil/tegafur,B2855,
+NCT00677144,Capecitabine,B474,
+NCT00629057,MVA-BN-PRO,B6315,
+NCT00634894,Letrozole,B302,Small Molecule
+NCT00634894,Placebo Control,,
+NCT01442909,Docetaxel,B2814,Small Molecule
+NCT01442909,Pemetrexed,B814,
+NCT00615589,Fludarabine,B346,Small Molecule
+NCT00615589,Busulfan,B2060,
+NCT00615589,Hematopoietic Cell Transplantation,,
+NCT00624182,URLC10 peptide vaccine,B3327,Subunit Vaccine
+NCT00624182,Gemcitabine,B2079,Small Molecule
+NCT00602030,Entinostat,B882,Small Molecule
+NCT00602030,Erlotinib,B1928,
+NCT00761085,Morphine,B2007,Small Molecule
+NCT00761085,Methadone,B1990,
+NCT00357760,Aflibercept,B401,Small Molecule
+NCT00573755,Anastrozole,B289,Small Molecule
+NCT00573755,Exemestane,B86,
+NCT00573755,Letrozole,B302,
+NCT00573755,sorafenib tosylate,B8463,
+NCT00573755,Placebo Control,,
+NCT00585845,CRS 207,B3496,Oncolytic Bacteria
+NCT00613743,Morphine,B2007,Small Molecule
+NCT00613743,Quinine Hydrochloride,,
+NCT00467051,Carboplatin,B274,Small Molecule
+NCT00467051,Filgrastim,B157,Other Protein Therapy
+NCT00467051,Ifosfamide,B8,
+NCT00467051,Laboratory Biomarker Analysis,B1250,
+NCT00467051,Paclitaxel,,
+NCT00431704,Vinorelbine,B1929,Small Molecule
+NCT00431704,Carboplatin,B274,Antibody
+NCT00431704,Trastuzumab,B168,
+NCT00471445,Ketamine,B2027,Small Molecule
+NCT00471445,Amitriptyline,B1978,
+NCT00471445,Placebo Control,,
+NCT00502307,Tivozanib,B260,Small Molecule
+NCT00502307,Placebo Control,,
+NCT00557609,Tivantinib,B577,Small Molecule
+NCT00526799,Sorafenib,B270,Small Molecule
+NCT00526799,Topotecan,B2067,
+NCT00527930,Gimeracil/oteracil/tegafur,B2855,Small Molecule
+NCT00527930,Oxaliplatin,B1229,
+NCT00531401,Salirasib,B823,Small Molecule
+NCT00954135,Letrozole,B302,Small Molecule
+NCT00954135,Cyclophosphamide,B2818,
+NCT00954135,Sorafenib,B270,
+NCT00446069,morphine sulfate,B9224,
+NCT00471276,Sunitinib,B1915,Small Molecule
+NCT00849186,sunitinib malate,B9127,
+NCT00849186,Neoadjuvant Therapy,,
+NCT00849186,Therapeutic Conventional Surgery,,
+NCT01268163,Docetaxel,B2814,Small Molecule
+NCT01706627,Melatonin,B1469,Small Molecule
+NCT00565656,Bevacizumab,B167,Antibody
+NCT00372905,Rituximab,B163,Antibody
+NCT00372905,Bortezomib,B958,Small Molecule
+NCT00372905,Indium In-111 Ibritumomab Tiuxetan,B175,Antibody Drug Conjugate (ADC)
+NCT00372905,Yttrium Y-90 Ibritumomab Tiuxetan,,
+NCT00372905,Ibritumomab tiuxetan,,
+NCT00429182,Carboplatin,B274,Small Molecule
+NCT00429182,Cyclophosphamide,B2818,
+NCT00429182,Thiotepa,B1998,
+NCT00429182,Hematopoietic Cell Transplantation,,
+NCT00469859,Cytarabine,B2050,Small Molecule
+NCT00469859,Idarubicin,B41,
+NCT00469859,Lestaurtinib,B1968,
+NCT00474669,Docetaxel,B2814,Small Molecule
+NCT00925314,Transgenic Lymphocyte Immunization Vaccine,,
+NCT00498407,Elacytarabine,B589,Small Molecule
+NCT00653848,Docetaxel,B2814,Small Molecule
+NCT00466843,Antithymocyte globulin,B2844,Other Protein Therapy
+NCT00466843,Prednisone,B1979,Small Molecule
+NCT00568815,Rituximab,B163,Antibody
+NCT00568815,Etoposide,B1463,Small Molecule
+NCT00568815,Cytarabine,B2050,
+NCT00568815,Cisplatin,B49,
+NCT00568815,Methionine,B1244,
+NCT00598091,Gemcitabine,B2079,Small Molecule
+NCT00598091,Dasatinib,B293,
+NCT00620295,Bortezomib,B958,Small Molecule
+NCT00620295,Gemcitabine,B2079,
+NCT00620295,gemcitabine hydrochloride,B9303,
+NCT00723216,enoxaparin,B8353,
+NCT00723216,Physical prophylaxis,,
+NCT00432562,vinorelbine tartrate,B9142,
+NCT00444535,Lapatinib,B1930,Small Molecule
+NCT00444535,Bevacizumab,B167,Antibody
+NCT00085098,Filgrastim,B157,Other Protein Therapy
+NCT00085098,Carboplatin,B274,Small Molecule
+NCT00085098,Cisplatin,B49,
+NCT00085098,Cyclophosphamide,B2818,
+NCT00085098,Etoposide,B1463,
+NCT00085098,Radiation Therapy,,
+NCT00406302,Docetaxel,B2814,Small Molecule
+NCT00406302,Oxaliplatin,B1229,Antibody
+NCT00406302,Cetuximab,B164,
+NCT00406302,Surgical Procedure,,
+NCT00434330,Peginesatide,B625,Engineered Protein Therapy
+NCT00434330,Epoetin alfa,B155,Other Protein Therapy
+NCT00434330,Epoetin beta,B731,
+NCT00733889,Cetuximab,B164,Antibody
+NCT00733889,Docetaxel,B2814,Small Molecule
+NCT00733889,Cisplatin,B49,
+NCT00733889,Fluorouracil,B493,
+NCT00733889,Radiation Therapy,,
+NCT00382733,Topotecan,B2067,Small Molecule
+NCT00398281,Dutasteride,B108,Small Molecule
+NCT00398281,Placebo Control,,
+NCT00551512,CBP 501,B2420,Engineered Protein Therapy
+NCT00551512,Cisplatin,B49,Small Molecule
+NCT00625937,Cisplatin,B49,Small Molecule
+NCT00625937,Docetaxel,B2814,
+NCT00625937,Gimeracil/oteracil/tegafur,B2855,
+NCT00625937,Radiation Therapy,,
+NCT00411138,Radiation Therapy,B49,Small Molecule
+NCT00411138,Cisplatin,B274,
+NCT00411138,Carboplatin,B1250,
+NCT00411138,Paclitaxel,,
+NCT00373373,Sorafenib,B270,Small Molecule
+NCT00373373,Placebo Control,,
+NCT00418093,Gemcitabine,B2079,Small Molecule
+NCT00418093,Oxaliplatin,B1229,Antibody
+NCT00418093,Bevacizumab,B167,
+NCT00368121,Cetuximab,B164,Antibody
+NCT00368121,Dexamethasone,B1128,Small Molecule
+NCT00463073,Cetuximab,B164,Antibody
+NCT00463073,Bevacizumab,B167,Small Molecule
+NCT00463073,Irinotecan,B1679,
+NCT00743067,Foretinib,B220,Small Molecule
+NCT00345163,Bevacizumab,B167,Antibody
+NCT00345163,Irinotecan,B1679,Small Molecule
+NCT00381875,E1M184V peptide vaccine - National Institutes of Health Clinical Center ,B11683,Subunit Vaccine
+NCT00381875,Incomplete Freund's adjuvant,B1603,Vaccine Adjuvant
+NCT00381875,Sargramostim,B181,Other Protein Therapy
+NCT00381875,Immunoenzyme Procedure,,
+NCT00330915,Pemetrexed,B814,Small Molecule
+NCT00336856,Cetuximab,B164,Antibody
+NCT00336856,Irinotecan,B1679,Small Molecule
+NCT00339131,Cold Contaminant-free Iobenguane I-131,,
+NCT00387205,Pazopanib,B1649,Small Molecule
+NCT00387205,Lapatinib,B1930,
+NCT00307723,Bevacizumab,B167,Antibody
+NCT00307723,Fluorouracil,B493,Small Molecule
+NCT00307723,Oxaliplatin,B1229,
+NCT00307723,Gemcitabine,B2079,
+NCT00307723,External Beam Radiation Therapy,,
+NCT00316875,lapatinib ditosylate,B9143,Small Molecule
+NCT00316875,Pegylated liposomal doxorubicin,B2819,
+NCT00352755,Peritonectomy,B493,Small Molecule
+NCT00352755,Fluorouracil,,
+NCT00352755,FOLFOX,,
+NCT00319748,852A,B2755,Small Molecule
+NCT00454324,Carboplatin,B274,Small Molecule
+NCT00454324,Nab-paclitaxel,B7744,
+NCT00508807,Bardoxolone methyl,B470,Small Molecule
+NCT01087424,Prednisone,B1979,Small Molecule
+NCT01087424,Rituximab,B163,Antibody
+NCT01087424,Doxorubicin,B1914,
+NCT01087424,Cyclophosphamide,B2818,
+NCT01087424,Vincristine,B2083,
+NCT00321100,Bevacizumab,B167,Antibody
+NCT00321100,Cetuximab,B164,Small Molecule
+NCT00321100,Oxaliplatin,B1229,
+NCT00321100,Capecitabine,B474,
+NCT00319839,Nab-paclitaxel,B7744,Small Molecule
+NCT00319839,Cetuximab,B164,Antibody
+NCT00420485,Gimatecan,B46,Small Molecule
+NCT00446290,Docetaxel,B2814,Small Molecule
+NCT00446290,Capecitabine,B474,
+NCT00446290,Oxaliplatin,B1229,
+NCT00458796,Zoledronic acid,B2822,Small Molecule
+NCT00458796,Quality-of-Life Assessment,,
+NCT00406978,Prednisone,B1979,Small Molecule
+NCT00406978,Melphalan,B2073,Gene Therapy
+NCT00406978,Thalidomide,B1641,
+NCT00406978,Defibrotide,B665,
+NCT00303082,Lactobacillus rhamnosus,,
+NCT00303082,Lactobacillus reuteri Probiotic Tablet,,
+NCT00303953,Belinostat,B1217,Small Molecule
+NCT00389922,lapatinib ditosylate,B9143,
+NCT00389922,vinorelbine tartrate,B9142,
+NCT00389922,Comparative Genomic Hybridization,,
+NCT00389922,Cytogenetic Analysis,,
+NCT00389922,Gene Expression Analysis,,
+NCT00389922,Genetic Variation Analysis,,
+NCT00389922,Polymerase Chain Reaction,,
+NCT00389922,Polymorphism Analysis,,
+NCT00389922,Reverse Transcriptase-Polymerase Chain Reaction,,
+NCT00389922,Immunohistochemistry Staining Method,,
+NCT00389922,Laboratory Biomarker Analysis,,
+NCT00543231,oblimersen sodium,B8705,DNA Oligonucleotide Therapy
+NCT00543231,BP1002,B3970,
+NCT00861419,Sorafenib,B270,Small Molecule
+NCT00861419,motesanib diphosphate,B9155,Engineered Protein Therapy
+NCT00861419,Trebananib,B678,Antibody
+NCT00861419,Sunitinib,B1915,
+NCT00861419,Bevacizumab,B167,
+NCT00174369,Mirdametinib,B1709,Small Molecule
+NCT00237575,Gemcitabine,B2079,Small Molecule
+NCT00237575,Cisplatin,B49,Other Protein Therapy
+NCT00237575,Sargramostim,B181,
+NCT00237575,Filgrastim,B157,
+NCT01058538,Bifikafusp alfa,B2472,Cytokine Fusion Protein (Immunocytokine)
+NCT01058538,Interleukin-2,B2881,
+NCT03362684,Cetuximab,B164,Antibody
+NCT03362684,FOLFOX,,
+NCT00240682,Cetuximab,B164,Antibody
+NCT00310050,pemetrexed disodium,B8763,Small Molecule
+NCT00310050,Pemetrexed,B814,
+NCT00310050,Radiation Therapy,,
+NCT02013817,Rituximab,B163,Antibody
+NCT02013817,Fludarabine,B346,Small Molecule
+NCT02013817,Cyclophosphamide,B2818,
+NCT00121225,Vorinostat,B2107,Small Molecule
+NCT00247507,Acetylcysteine,B1964,Small Molecule
+NCT00248404,NB 1011,B4046,Small Molecule
+NCT00250419,V930,B3711,Cancer Vaccine
+NCT00288925,Z-360,B2540,Small Molecule
+NCT00376740,Zoledronic acid,B2822,Small Molecule
+NCT00532285,Paclitaxel,B1250,Small Molecule
+NCT00532285,Gemcitabine,B2079,
+NCT00129571,XL 820,B2334,Small Molecule
+NCT00207077,Cetuximab,B164,Antibody
+NCT00207077,Erlotinib,B1928,Small Molecule
+NCT00361088,Bortezomib,B958,Small Molecule
+NCT00361088,Tipifarnib,B890,
+NCT02182050,INV-1120,B3769,Small Molecule
+NCT00100945,Gefitinib,B2097,Small Molecule
+NCT00125749,ACT 2001,B4572,
+NCT00138177,Oxaliplatin,B1229,Small Molecule
+NCT00138177,leucovorin calcium,B8438,
+NCT00138177,Vorinostat,B2107,
+NCT00138177,Fluorouracil,B493,
+NCT00176748,Axitinib,B262,Small Molecule
+NCT00196820,Capecitabine,B474,Small Molecule
+NCT00271804,Bortezomib,B958,Small Molecule
+NCT00398554,Cyclophosphamide,B2818,Small Molecule
+NCT00398554,doxorubicin hydrochloride,B9124,
+NCT00398554,Etoposide,B1463,
+NCT00398554,Prednisone,B1979,
+NCT00398554,vinblastine sulfate,B8563,
+NCT00398554,vincristine sulfate,B9307,
+NCT00398554,Radiation Therapy,,
+NCT00544986,Anastrozole,B289,Small Molecule
+NCT00217711,Capecitabine,B474,Small Molecule
+NCT00217711,irinotecan hydrochloride,B9055,
+NCT00217711,Oxaliplatin,B1229,
+NCT00295971,Antithymocyte globulin,B2844,Other Protein Therapy
+NCT00295971,Therapeutic Allogeneic Lymphocytes,B8555,Small Molecule
+NCT00295971,fludarabine phosphate,B1998,
+NCT00295971,Thiotepa,,
+NCT00295971,Allogeneic Bone Marrow Transplantation,,
+NCT00295971,Allogeneic Hematopoietic Stem Cell Transplantation,,
+NCT00295971,In Vitro-Treated Peripheral Blood Stem Cell Transplantation,,
+NCT00295971,Total-Body Irradiation,,
+NCT00083083,Carboplatin,B274,Small Molecule
+NCT00083083,Cisplatin,B49,Radiopharmaceutical Imaging
+NCT00083083,Docetaxel,B2814,
+NCT00083083,Etoposide,B1463,
+NCT00083083,Paclitaxel,B1250,
+NCT00083083,vinblastine sulfate,B8563,
+NCT00083083,vinorelbine tartrate,B9142,
+NCT00083083,Gene Expression Analysis,B2838,
+NCT00083083,Positron Emission Tomography,,
+NCT00083083,Fludeoxyglucose F-18,,
+NCT00083083,Radiation Therapy,,
+NCT00101270,irinotecan hydrochloride,B9055,Small Molecule
+NCT00101270,Oxaliplatin,B1229,
+NCT00106262,Bortezomib,B958,Small Molecule
+NCT00106262,Irinotecan,B1679,
+NCT00121602,Darbepoetin alfa,B156,Other Protein Therapy
+NCT00191854,Gemcitabine,B2079,Small Molecule
+NCT00191854,Paclitaxel,B1250,
+NCT00191854,Carboplatin,B274,
+NCT00191854,Cisplatin,B49,
+NCT00102791,Senicapoc,,
+NCT00142415,Girentuximab,B428,Antibody
+NCT00142415,Lutetium Lu 177-DOTA,,
+NCT00806923,Cisplatin,B49,Small Molecule
+NCT00806923,Gemcitabine,B2079,Antibody
+NCT00806923,Placebo Control,B167,
+NCT00806923,Bevacizumab,,
+NCT00147901,Alemtuzumab,B169,Antibody
+NCT00147901,Cyclophosphamide,B2818,Small Molecule
+NCT00147901,Fludarabine,B346,
+NCT00457743,sunitinib malate,B9127,
+NCT00874978,Lenalidomide,B2071,Small Molecule
+NCT00216437,Capecitabine,B474,Small Molecule
+NCT00041262,Cisplatin,B49,Small Molecule
+NCT00041262,epirubicin hydrochloride,B8960,
+NCT00041262,Fluorouracil,B493,
+NCT00041262,Conventional Surgery,,
+NCT00041262,Neoadjuvant Therapy,,
+NCT00096135,Filgrastim,B157,Other Protein Therapy
+NCT00096135,Cyclophosphamide,B2818,Small Molecule
+NCT00096135,Cytarabine,B2050,
+NCT00096135,daunorubicin hydrochloride,B8625,
+NCT00096135,Dexamethasone,B1128,
+NCT00096135,Etoposide,B1463,
+NCT00096135,leucovorin calcium,B8438,
+NCT00096135,Mercaptopurine,B2978,
+NCT00096135,Methotrexate,B997,
+NCT00096135,Pegaspargase,B675,
+NCT00096135,Hydrocortisone,B1133,
+NCT00096135,vincristine sulfate,B9307,
+NCT00096135,High-Dose Methotrexate Regimen,,
+NCT00096135,Cranial Irradiation,,
+NCT00155259,Docetaxel,B2814,Small Molecule
+NCT00155259,Cisplatin,B49,
+NCT00155259,Capecitabine,B474,
+NCT00088556,canfosfamide hydrochloride,B8736,Small Molecule
+NCT00088556,Carboplatin,B274,
+NCT00088556,Paclitaxel,B1250,
+NCT00093730,BMS 599626,B2151,Small Molecule
+NCT00176501,Therapeutic Allogeneic Lymphocytes,,
+NCT00076102,Pirfenidone,B246,Small Molecule
+NCT00227682,Ascorbic acid,B530,Small Molecule
+NCT00227682,Arsenic trioxide,B2774,
+NCT00227682,Dexamethasone,B1128,
+NCT00227682,Thalidomide,B1641,
+NCT00085462,Aldesleukin,B136,Other Protein Therapy
+NCT00085462,Filgrastim,B157,Small Molecule
+NCT00085462,gp100-Fowlpox Vaccine,B2818,
+NCT00085462,Therapeutic Autologous Lymphocytes,B8555,
+NCT00085462,Therapeutic Tumor Infiltrating Lymphocytes,,
+NCT00085462,Cyclophosphamide,,
+NCT00085462,fludarabine phosphate,,
+NCT00245089,Dactinomycin,B341,Small Molecule
+NCT00245089,Cyclophosphamide,B2818,
+NCT00245089,vincristine sulfate,B9307,
+NCT02461121,HLA mismatched stem cell,B2845,Small Molecule
+NCT02461121,HLA matched stem cell,B310,Other Protein Therapy
+NCT02461121,Cyclosporin,B2050,
+NCT02461121,Mycophenolate mofetil,B346,
+NCT02461121,Cytarabine,B2844,
+NCT02461121,Fludarabine,B2818,
+NCT02461121,Antithymocyte globulin,,
+NCT02461121,Cyclophosphamide,,
+NCT00159445,Gemcitabine,B2079,Small Molecule
+NCT00159445,Capecitabine,B474,
+NCT00080990,Alvocidib,B1252,Small Molecule
+NCT00080990,Fluorouracil,B493,
+NCT00080990,Oxaliplatin,B1229,
+NCT00080990,leucovorin calcium,B8438,
+NCT00072670,Trabectedin,B2772,Small Molecule
+NCT00077025,Gefitinib,B2097,Small Molecule
+NCT00077025,Anastrozole,B289,
+NCT00077493,CAT 3888,B4105,Antibody
+NCT00077493,Moxetumomab pasudotox,B439,Antibody Drug Conjugate (ADC)
+NCT00077493,Monoclonal antibodies,B2833,
+NCT00191477,Gemcitabine,B2079,Small Molecule
+NCT00191477,Transurethral Resection of Bladder Tumor,,
+NCT00191477,Placebo Control,,
+NCT00426101,Dexamethasone,B1128,Small Molecule
+NCT00426101,Etoposide,B1463,
+NCT00426101,Cyclosporin,B2845,
+NCT00426101,Methotrexate,B997,
+NCT00426101,Prednisolone,B266,
+NCT00426101,Intrathecal Chemotherapy,,
+NCT00426101,Hematopoietic Cell Transplantation,,
+NCT02494596,Capecitabine,B474,Small Molecule
+NCT02494596,Pertuzumab-biosimilar-Biocad,B6906,Antibody
+NCT00226798,Capecitabine,B474,Small Molecule
+NCT01270906,dovitinib lactate,B9088,
+NCT00154349,imatinib mesylate,B9326,
+NCT00617968,Docetaxel,B2814,Small Molecule
+NCT00069160,Docetaxel,B2814,Small Molecule
+NCT00069160,Tariquidar,B1002,
+NCT00069160,Technetium Tc-99m Sestamibi,,
+NCT00086931,Capecitabine,B474,Small Molecule
+NCT00086931,Oxaliplatin,B1229,
+NCT00086931,Conventional Surgery,,
+NCT00086931,Chemotherapy,,
+NCT00086931,Radiation Therapy,,
+NCT00504660,Capecitabine,B474,Small Molecule
+NCT00504660,Celecoxib,B72,
+NCT00504660,Temozolomide,B2056,
+NCT00504660,Lomustine,B1807,
+NCT00504660,Tioguanine,B2887,
+NCT00489983,Pemetrexed,B814,Small Molecule
+NCT00489983,Gemcitabine,B2079,
+NCT00061958,Arsenic trioxide,B2774,Small Molecule
+NCT00064311,Ravuconazole,,
+NCT00319618,Gefitinib,B2097,Small Molecule
+NCT00319618,Docetaxel,B2814,
+NCT00168727,Ibritumomab tiuxetan,B175,Antibody Drug Conjugate (ADC)
+NCT00060645,Ridaforolimus,B564,Small Molecule
+NCT00126269,Cisplatin,B49,Small Molecule
+NCT00126269,Gemcitabine,B2079,
+NCT00488709,Topotecan,B2067,Small Molecule
+NCT00488709,Fludarabine,B346,
+NCT00488709,Cytarabine,B2050,
+NCT01085058,Lenograstim,B733,Other Protein Therapy
+NCT00193479,Cyclophosphamide,B2818,Small Molecule
+NCT00193479,Mitoxantrone,B1952,Antibody
+NCT00193479,Vincristine,B2083,
+NCT00193479,Prednisone,B1979,
+NCT00193479,Rituximab,B163,
+NCT00431561,Trabedersen,B659,Antisense Oligonucleotide (ASO)
+NCT00431561,Temozolomide,B2056,Small Molecule
+NCT00431561,Procarbazine,B267,
+NCT00431561,Lomustine,B1807,
+NCT00431561,Vincristine,B2083,
+NCT00431561,Drug Delivery System,,
+NCT00431561,Intratumoral Route of Administration,,
+NCT00060567,Indisulam,B2038,Small Molecule
+NCT00060567,Irinotecan,B1679,
+NCT00071955,Autologous Immunoglobulin Idiotype-KLH Conjugate Vaccine,B181,Other Protein Therapy
+NCT00071955,Sargramostim,,
+NCT00060242,fosbretabulin disodium,B8420,
+NCT00122499,Tadalafil,B2040,Small Molecule
+NCT00060710,Proapoptotic Sulindac Analog CP-461,,
+NCT00334295,Fulvestrant,B276,Small Molecule
+NCT00058006,Celecoxib,B72,Small Molecule
+NCT00058006,Adjuvant Therapy,,
+NCT00047242,UCN 01,B2137,Small Molecule
+NCT00047242,irinotecan hydrochloride,B9055,
+NCT00149019,T-cell Engaging Bispecific Antibody,,
+NCT00448643,Carboplatin,B274,Small Molecule
+NCT00448643,Paclitaxel,B1250,
+NCT00448643,Cisplatin,B49,
+NCT00448643,Whole-Abdominal Irradiation,,
+NCT00448643,High-Dose-Rate Vaginal Brachytherapy,,
+NCT00044525,Ortataxel,B1114,Small Molecule
+NCT00256230,Disulfiram,B2106,Small Molecule
+NCT00023933,Iodine I 131 Monoclonal Antibody CC49-deltaCH2,,
+NCT00328549,Pegylated Interferon Alfa,B372,Small Molecule
+NCT00328549,Ribavirin,,
+NCT00024310,Folic acid,B366,Small Molecule
+NCT00024310,Lometrexol,B999,
+NCT00024310,Paclitaxel,B1250,
+NCT00030069,Calcitriol,B2070,Small Molecule
+NCT00030069,Dexamethasone,B1128,
+NCT00050843,Thalidomide,B1641,Small Molecule
+NCT00041808,MTC DOX,B6298,Small Molecule
+NCT00041808,Chemotherapy,,
+NCT00403624,Oxaliplatin,B1229,Small Molecule
+NCT00586898,Leuprorelin,B2805,Other Protein Therapy
+NCT00586898,Goserelin,B121,Small Molecule
+NCT00586898,Ketoconazole,B349,
+NCT00586898,Bicalutamide,B1219,
+NCT00586898,Testosterone,B1129,
+NCT00586898,Estradiol,B273,
+NCT00038649,imatinib mesylate,B9326,
+NCT00014118,Carboplatin,B274,Small Molecule
+NCT00014118,Paclitaxel,B1250,
+NCT00014118,Conventional Surgery,,
+NCT00014118,Radiation Therapy,,
+NCT00027742,Peginterferon alfa-2a,B151,Other Protein Therapy
+NCT00027742,Temozolomide,B2056,Small Molecule
+NCT00211198,Denileukin diftitox,B150,Toxin Fusion Protein (Immunotoxin)
+NCT00014690,Clevidipine,B240,Small Molecule
+NCT00014690,topotecan hydrochloride,B9293,
+NCT00022334,Alpha-Fetoprotein,,
+NCT00550784,Filgrastim,B157,Other Protein Therapy
+NCT00550784,Cisplatin,B49,Small Molecule
+NCT00550784,Cyclophosphamide,B2818,
+NCT00550784,Melphalan,B2073,
+NCT00550784,Paclitaxel,B1250,
+NCT00550784,topotecan hydrochloride,B9293,
+NCT00550784,TdT-Mediated dUTP Nick End Labeling Assay,,
+NCT00550784,Gene Expression Analysis,,
+NCT00550784,Immunohistochemistry Staining Method,,
+NCT00550784,Peripheral Blood Stem Cell Transplantation,,
+NCT00006257,Paclitaxel,B1250,Small Molecule
+NCT00006257,Semaxanib,B880,
+NCT00006484,Carboplatin,B274,Small Molecule
+NCT00006484,Paclitaxel,B1250,
+NCT00006484,Tirapazamine,B1714,
+NCT00004208,Antithymocyte Globulin Equine/Cyclosporine Regimen,B2845,Small Molecule
+NCT00004208,Cyclosporin,,
+NCT00008294,FOLFOX,B1128,Small Molecule
+NCT00008294,Dexamethasone,B2088,
+NCT00008294,Floxuridine,B493,
+NCT00008294,Fluorouracil,B8438,
+NCT00008294,leucovorin calcium,B1229,
+NCT00008294,Oxaliplatin,,
+NCT00006107,Docetaxel,B2814,Small Molecule
+NCT00006107,Surgical Procedure,,
+NCT00006107,Radiation Therapy,,
+NCT00005841,MART-1 Antigen,B1603,Vaccine Adjuvant
+NCT00005841,gp100 Antigen,,
+NCT00005841,Incomplete Freund's adjuvant,,
+NCT00005841,Progenipoietin,,
+NCT00005841,Tyrosinase Peptide,,
+NCT00006122,Cytarabine,B2050,Small Molecule
+NCT00006122,Etoposide,B1463,Antibody Drug Conjugate (ADC)
+NCT00006122,Gemtuzumab ozogamicin,B145,
+NCT00006122,Idarubicin,B41,
+NCT00006122,mitoxantrone hydrochloride,B9162,
+NCT00006120,Docetaxel,B2814,Small Molecule
+NCT00006120,Paclitaxel,B1250,
+NCT00015821,Thalidomide,B1641,Small Molecule
+NCT00015821,Laboratory Biomarker Analysis,,
+NCT00005858,LMB 9,B6230,Antibody
+NCT01122121,leuprolide acetate,B9379,Small Molecule
+NCT01122121,Radiation Therapy,B2052,
+NCT01122121,Flutamide,,
+NCT01663714,Cyclophosphamides,B3286,Small Molecule
+NCT01663714,Vincristine,B2083,Antibody
+NCT01663714,Prednisone,B1979,
+NCT01663714,Tositumomab,B173,
+NCT01663714,Iodine I 131 tositumomab,B7755,
+NCT00022932,Iodine I 131 tositumomab,B7755,
+NCT01225874,Calaspargase pegol,B711,Other Protein Therapy
+NCT01225874,Cytarabine,B2050,Small Molecule
+NCT01225874,daunorubicin hydrochloride,B8625,
+NCT01225874,Dexamethasone,B1128,
+NCT01225874,Methotrexate,B997,
+NCT01225874,Pegaspargase,B675,
+NCT01225874,Prednisone,B1979,
+NCT01225874,vincristine sulfate,B9307,
+NCT00004172,Filgrastim,B157,Other Protein Therapy
+NCT00004172,Carboplatin,B274,Small Molecule
+NCT00004172,Cyclophosphamide,B2818,
+NCT00004172,Ifosfamide,B8,
+NCT00004172,Thiotepa,B1998,
+NCT00004172,Peripheral Blood Stem Cell Transplantation,,
+NCT00004172,Radiation Therapy,,
+NCT00004173,Oxaliplatin,B1229,Small Molecule
+NCT00004173,Paclitaxel,B1250,
+NCT00003810,Docetaxel,B2814,Small Molecule
+NCT00003810,gemcitabine hydrochloride,B9303,
+NCT00563862,Conventional Radiotherapy,B49,Small Molecule
+NCT00563862,Accelerated Radiation Therapy,B493,
+NCT00563862,Cisplatin,,
+NCT00563862,Fluorouracil,,
+NCT00004158,Melphalan,B2073,Small Molecule
+NCT00004158,Peripheral Blood Stem Cell Transplantation,,
+NCT00004158,Ho 166 DOTMP,,
+NCT00003645,Flutamide,B2052,Small Molecule
+NCT00003645,leuprolide acetate,B9379,
+NCT00003779,BCG vaccine,B722,Live biotherapeutics
+NCT00003664,Aldesleukin,B136,Other Protein Therapy
+NCT00003664,Interferon alpha-2b,B2811,Small Molecule
+NCT00003664,Fluorouracil,B493,
+NCT00003664,gemcitabine hydrochloride,B9303,
+NCT00003682,doxorubicin hydrochloride,B9124,Small Molecule
+NCT00003682,Methylprednisolone,B1988,
+NCT00004202,Carboplatin,B274,Small Molecule
+NCT00004202,Chemotherapy,B502,
+NCT00004202,Efaproxiral,B1250,
+NCT00004202,Paclitaxel,,
+NCT00004202,Radiation Therapy,,
+NCT00003447,gemcitabine hydrochloride,B9303,
+NCT00003447,vinorelbine tartrate,B9142,
+NCT00003463,Carmustine,B1806,Small Molecule
+NCT00003463,irinotecan hydrochloride,B9055,
+NCT00003463,Polifeprosan 20,,
+NCT00003463,Surgical Procedure,,
+NCT00003687,dextromethorphan hydrobromide,B9091,
+NCT00003687,morphine sulfate,B9224,
+NCT00003239,Interferon alpha-2b,B2811,Other Protein Therapy
+NCT00003239,Cytarabine,B2050,Small Molecule
+NCT00003239,Omacetaxine mepesuccinate,B1561,
+NCT00003210,Edodekin alfa,B730,Other Protein Therapy
+NCT00003210,Laboratory Biomarker Analysis,,
+NCT00003193,Amifostine,B3,Small Molecule
+NCT00003193,Paclitaxel,B1250,
+NCT00003193,Conventional Surgery,,
+NCT00003193,Radiation Therapy,,
+NCT00003357,GM2-KLH Vaccine,B3233,Engineered Protein Therapy
+NCT00003357,QS 21,,
+NCT00003128,Filgrastim,B157,Other Protein Therapy
+NCT00003128,Ifosfamide,B8,Small Molecule
+NCT00003128,Paclitaxel,B1250,
+NCT00004162,Sargramostim,B181,Other Protein Therapy
+NCT00004162,Methotrexate,B997,Small Molecule
+NCT00004162,Pegylated liposomal doxorubicin,B2819,
+NCT00004162,vincristine sulfate,B9307,
+NCT00001626,Antithymocyte globulin,B2844,Other Protein Therapy
+NCT00001626,Cyclophosphamide,B2818,Small Molecule
+NCT00001626,Cyclosporin,B2845,
+NCT00003261,Methotrexate,B997,Small Molecule
+NCT00003261,Zidovudine,B263,
+NCT00003261,Neoadjuvant Therapy,,
+NCT00003261,Radiation Therapy,,
+NCT00019214,MART-1 Antigen,B136,Other Protein Therapy
+NCT00019214,Aldesleukin,,
+NCT00019214,gp100 Antigen,,
+NCT00154726,Paclitaxel,B1250,Small Molecule
+NCT00002990,BCG vaccine,B722,Live biotherapeutics
+NCT00003495,Antineoplaston-A10,B3226,Small Molecule
+NCT00003495,Antineoplaston-AS2-1,B3227,
+NCT00001449,Gemcitabine,B2079,Small Molecule
+NCT00001449,Floxuridine,B2088,
+NCT00001449,Folinic acid,B226,
+NCT00002865,Filgrastim,B157,Other Protein Therapy
+NCT00002865,Cyclophosphamide,B2818,Small Molecule
+NCT00002865,Cytarabine,B2050,
+NCT00002865,Dexamethasone,B1128,
+NCT00002865,doxorubicin hydrochloride,B9124,
+NCT00002865,Etoposide,B1463,
+NCT00002865,Ifosfamide,B8,
+NCT00002865,leucovorin calcium,B8438,
+NCT00002865,Mesna,B2825,
+NCT00002865,Methotrexate,B997,
+NCT00002865,Hydrocortisone,B1133,
+NCT00002865,vincristine sulfate,B9307,
+NCT00002865,Low-LET Cobalt-60 Gamma Ray Therapy,,
+NCT00002865,Low-LET Photon Therapy,,
+NCT00869284,Cyclophosphamide,B2818,Small Molecule
+NCT00869284,Epirubicin,B1236,
+NCT00869284,Vindesine,B2787,
+NCT00869284,Prednisone,B1979,
+NCT00869284,Mitoxantrone,B1952,
+NCT00869284,Cytarabine,B2050,
+NCT00869284,Total-Body Irradiation,B1806,
+NCT00869284,Carmustine,B1463,
+NCT00869284,Etoposide,,
+NCT00869284,Peripheral Blood Stem Cell,,
+NCT00002551,Fluorouracil,B493,Small Molecule
+NCT00002551,leucovorin calcium,B8438,
+NCT00002551,levamisole hydrochloride,B8510,
+NCT00002551,Radiation Therapy,,
+NCT00001398,Ancestim,,
+NCT00003364,Cisplatin,B49,Small Molecule
+NCT00003364,Cyclophosphamide,B2818,
+NCT00003364,doxorubicin hydrochloride,B9124,
+NCT00003364,Etoposide,B1463,
+NCT00003364,vincristine sulfate,B9307,
+NCT00003364,Radiation Therapy,,
+NCT00002844,Cyclophosphamide,B2818,Small Molecule
+NCT00002844,Allogeneic Bone Marrow Transplantation,,
+NCT00002844,Autologous Bone Marrow Transplantation,,
+NCT00002844,Total-Body Irradiation,,
+NCT00002844,Bone Marrow Transplantation,,
+NCT00002456,Cyclosporin,B2845,Small Molecule
+NCT00002456,Methotrexate,B997,
+NCT00002456,Allogeneic Bone Marrow Transplantation,,
+NCT00000660,Etoposide,B1463,Small Molecule
+NCT00002003,mitoxantrone hydrochloride,B9162,Small Molecule
+NCT00002003,Etoposide,B1463,
+NCT00041691,Labetuzumab Y-90,B3435,Antibody Radiopharmaceutical
+NCT00365755,Carboplatin,B274,Small Molecule
+NCT00365755,Cisplatin,B49,
+NCT00365755,Cyclophosphamide,B2818,
+NCT00365755,Etoposide,B1463,
+NCT00365755,Melphalan,B2073,
+NCT00365755,vincristine sulfate,B9307,
+NCT00365755,Autologous Bone Marrow Transplantation,,
+NCT00365755,Conventional Surgery,,
+NCT01410708,Dasatinib,B293,Small Molecule
